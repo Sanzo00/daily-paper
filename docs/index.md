@@ -6,10 +6,12 @@ nav_order: 1
 
 # RAG Papers
 
-_Updated on 2026.11.29_
+_Updated on 2026.11.30_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-11-26**|**KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG**|Shizhuo Zhang et.al.|[2611.36349_(NeurIPS)](http://arxiv.org/abs/2611.36349)|
+|**2026-11-26**|**SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs**|Dylan Uno Syahfaril et.al.|[2611.35414_(ALT)](http://arxiv.org/abs/2611.35414)|
 |**2026-11-24**|**SPARQL-Planned Single-Hop Traversal over a Live Knowledge Graph for Multi-Hop Question Answering**|Priyesh Vakharia et.al.|[2611.31771_(ACL)](http://arxiv.org/abs/2611.31771)|
 |**2026-11-23**|**SuSi-RAG: A Hybrid Graph RAG for Equipment Maintenance**|Hansi Zhang et.al.|[2611.30588_(SC)](http://arxiv.org/abs/2611.30588)|
 |**2026-11-20**|**GERF: A Token-Efficient Multimodal Retrieval Framework for Schema-Guided Scientific Information Extraction**|Yiyu Qian et.al.|[2611.28295](http://arxiv.org/abs/2611.28295)|
