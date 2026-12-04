@@ -10,6 +10,10 @@ _Updated on 2026.12.04_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-03**|**XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**|Donghua Jiang et.al.|[2612.05921](http://arxiv.org/abs/2612.05921)|
+|**2026-12-03**|**Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix**|Ruozhuo Gan et.al.|[2612.05370](http://arxiv.org/abs/2612.05370)|
+|**2026-12-03**|**DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**|Nikhil Bhendawade et.al.|[2612.04814](http://arxiv.org/abs/2612.04814)|
+|**2026-12-03**|**xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference**|Ao Sun et.al.|[2612.05145](http://arxiv.org/abs/2612.05145)|
 |**2026-12-02**|**InferScale: GPU-Native KV Injection for Personalized LLM Serving**|Peter Li et.al.|[2607.27090](http://arxiv.org/abs/2607.27090)|
 |**2026-12-02**|**GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs**|Junjie Li et.al.|[2610.14754](http://arxiv.org/abs/2610.14754)|
 |**2026-12-02**|**AutoCache: Agentic Search for LLM Prefix Cache Compression**|Chi-Chih Chang et.al.|[2612.03651](http://arxiv.org/abs/2612.03651)|
@@ -52,6 +56,7 @@ _Updated on 2026.12.04_
 |**2026-11-26**|**KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG**|Shizhuo Zhang et.al.|[2611.36349_(NeurIPS)](http://arxiv.org/abs/2611.36349)|
 |**2026-11-26**|**Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving**|Longji Yao et.al.|[2611.36233](http://arxiv.org/abs/2611.36233)|
 |**2026-11-26**|**TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design**|Zhuohang Bian et.al.|[2611.35704](http://arxiv.org/abs/2611.35704)|
+|**2026-11-26**|**Dovetail: Enabling FP4 KV Cache for Efficient LLM Serving on FP8-Capable GPUs**|Chengxi Liao et.al.|[2612.04377](http://arxiv.org/abs/2612.04377)|
 |**2026-11-25**|**Exact on Paper: Which LLM Serving Shortcuts Flip Graded Answers, Measured Against the Noise of Reordering the Same Requests**|Sharven Rane et.al.|[2611.29663_(CHI)](http://arxiv.org/abs/2611.29663)|
 |**2026-11-25**|**Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation**|Sentao Miao et.al.|[2611.34584](http://arxiv.org/abs/2611.34584)|
 |**2026-11-25**|**TigerTTS: Draft-Guided Multi-Frame Parallel Speech-Token Language Model for Fast and Robust Text-to-Speech**|Dewei Kong et.al.|[2611.34241](http://arxiv.org/abs/2611.34241)|

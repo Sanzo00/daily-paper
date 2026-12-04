@@ -14,6 +14,8 @@ _Updated on 2026.12.04_
 |**2026-12-03**|**ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory**|Kaili Wang et.al.|[2611.37679](http://arxiv.org/abs/2611.37679)|
 |**2026-12-03**|**Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents**|Amine Lbath et.al.|[2611.36559](http://arxiv.org/abs/2611.36559)|
 |**2026-12-03**|**Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?**|Ashwini Mandal et.al.|[2612.03585](http://arxiv.org/abs/2612.03585)|
+|**2026-12-03**|**Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models**|Xuan Dong et.al.|[2612.03897](http://arxiv.org/abs/2612.03897)|
+|**2026-12-03**|**WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image**|Lifu Wei et.al.|[2612.00969](http://arxiv.org/abs/2612.00969)|
 |**2026-12-03**|**On the use and limitations of large language models in historical scholarship**|Holle Meding et.al.|[2612.06215](http://arxiv.org/abs/2612.06215)|
 |**2026-12-03**|**Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs**|Erik Lindstrand et.al.|[2612.06203_(ICS)](http://arxiv.org/abs/2612.06203)|
 |**2026-12-03**|**Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade**|Faaz Khan Mohammad et.al.|[2612.05991](http://arxiv.org/abs/2612.05991)|
@@ -45,6 +47,9 @@ _Updated on 2026.12.04_
 |**2026-12-03**|**Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI**|Fathima Nuzla Ismail et.al.|[2612.05877](http://arxiv.org/abs/2612.05877)|
 |**2026-12-03**|**Search Pathology Diagnosis for Automated Discovery**|Alistair Cheong Liang Chuen et.al.|[2612.05687_(AVI)](http://arxiv.org/abs/2612.05687)|
 |**2026-12-03**|**Agent Memory Scaling Laws for Verified Trainium Kernel Generation**|Simran Kaur et.al.|[2612.04978](http://arxiv.org/abs/2612.04978)|
+|**2026-12-03**|**Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents**|Tiancheng Zhu et.al.|[2612.06137](http://arxiv.org/abs/2612.06137)|
+|**2026-12-03**|**Robots Should Not Start Over**|Zeyu Lou et.al.|[2612.05284](http://arxiv.org/abs/2612.05284)|
+|**2026-12-03**|**CamAct: From Personal Visual Memories to Actions**|Sihan Yang et.al.|[2612.05205](http://arxiv.org/abs/2612.05205)|
 |**2026-12-02**|**CoEvo-Mem: Co-Evolving Retrieval Policy and Memory Bank for LLM Agents**|Bowen Ye et.al.|[2608.01739](http://arxiv.org/abs/2608.01739)|
 |**2026-12-02**|**SlotNarrative: Persistent Object Narratives for Video-Language Understanding**|Junzhe Chen et.al.|[2608.04866](http://arxiv.org/abs/2608.04866)|
 |**2026-12-02**|**AgentDiscover: Autonomous Discovery with Minimal Search Scaffolding**|Mahdi Farahbakhsh et.al.|[2610.05334_(DIS)](http://arxiv.org/abs/2610.05334)|
@@ -68,7 +73,6 @@ _Updated on 2026.12.04_
 |**2026-12-02**|**FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration**|Sean MacAvaney et.al.|[2612.04332](http://arxiv.org/abs/2612.04332)|
 |**2026-12-02**|**Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation**|Yang Yi et.al.|[2612.04330](http://arxiv.org/abs/2612.04330)|
 |**2026-12-02**|**DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory**|Min-Seop Kwak et.al.|[2612.04169](http://arxiv.org/abs/2612.04169)|
-|**2026-12-02**|**Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models**|Xuan Dong et.al.|[2612.03897](http://arxiv.org/abs/2612.03897)|
 |**2026-12-02**|**Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries**|Jeremy Canale et.al.|[2612.03557_(USENIX Security)](http://arxiv.org/abs/2612.03557)|
 |**2026-12-02**|**EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments**|Zhenyu Liang et.al.|[2612.03496](http://arxiv.org/abs/2612.03496)|
 |**2026-12-02**|**Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering**|Yang Gao et.al.|[2612.03321](http://arxiv.org/abs/2612.03321)|
@@ -79,6 +83,7 @@ _Updated on 2026.12.04_
 |**2026-12-02**|**Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent**|Tarık Ege Bilsel et.al.|[2612.02376](http://arxiv.org/abs/2612.02376)|
 |**2026-12-02**|**GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation**|Yijun Liu et.al.|[2612.01798](http://arxiv.org/abs/2612.01798)|
 |**2026-12-02**|**Architectural Limits on Working Memory Make LLMs More Human-Like**|Samuel Joseph Amouyal et.al.|[2612.04579](http://arxiv.org/abs/2612.04579)|
+|**2026-12-02**|**TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises**|Sudhanshu Jaiswal et.al.|[2612.04470](http://arxiv.org/abs/2612.04470)|
 |**2026-12-01**|**Composable CXL Memory as a Kubernetes-Native Shared Memory for LLM Serving**|Hongjian Fan et.al.|[2609.10790](http://arxiv.org/abs/2609.10790)|
 |**2026-12-01**|**DropKV: Decoupling Residual-Output Perturbation for Near-Optimal KV-Cache Eviction**|Aozhong Zhang et.al.|[2610.22130_(NeurIPS)](http://arxiv.org/abs/2610.22130)|
 |**2026-12-01**|**Asymptotic Optimality of $cμ$-Rule for LLM Inference Scheduling under Memory Constraint**|Zhenghao Li et.al.|[2611.04807](http://arxiv.org/abs/2611.04807)|
@@ -121,7 +126,6 @@ _Updated on 2026.12.04_
 |**2026-12-01**|**CoReMem: Coverage-Aware Multi-Resolution Spatial Memory for Vision-Language Navigation**|Han Zhou et.al.|[2612.01187](http://arxiv.org/abs/2612.01187)|
 |**2026-12-01**|**FastCWM: Streaming Code World Models That Learn from Their Own Renders**|Hao Wu et.al.|[2612.01144](http://arxiv.org/abs/2612.01144)|
 |**2026-12-01**|**TouchMem: Improving Embodied Coding Agents with Tactile Memory**|Jizhong Li et.al.|[2612.01109](http://arxiv.org/abs/2612.01109)|
-|**2026-12-01**|**WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image**|Lifu Wei et.al.|[2612.00969_(CVPR)](http://arxiv.org/abs/2612.00969)|
 |**2026-12-01**|**RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory**|Sparsh Rastogi et.al.|[2612.00920](http://arxiv.org/abs/2612.00920)|
 |**2026-12-01**|**Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents**|Yun Wang et.al.|[2612.00752_(SC)](http://arxiv.org/abs/2612.00752)|
 |**2026-12-01**|**Agentic Group Evolution For Frontier Scientific Discovery**|Sixue Xing et.al.|[2612.00750](http://arxiv.org/abs/2612.00750)|
