@@ -6,13 +6,17 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.03_
+_Updated on 2026.12.04_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
-|**2026-12-02**|**Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review**|Gurjot Singh et.al.|[2612.03697_(NeurIPS)](http://arxiv.org/abs/2612.03697)|
+|**2026-12-03**|**Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review**|Gurjot Singh et.al.|[2612.03697_(NeurIPS)](http://arxiv.org/abs/2612.03697)|
+|**2026-12-03**|**JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference**|Zijian Wen et.al.|[2611.38629](http://arxiv.org/abs/2611.38629)|
+|**2026-12-03**|**RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement**|Tianyuan Wu et.al.|[2612.05815](http://arxiv.org/abs/2612.05815)|
+|**2026-12-03**|**CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion**|Houze Zhu et.al.|[2612.05037](http://arxiv.org/abs/2612.05037)|
 |**2026-12-02**|**AutoCache: Agentic Search for LLM Prefix Cache Compression**|Chi-Chih Chang et.al.|[2612.03651](http://arxiv.org/abs/2612.03651)|
 |**2026-12-02**|**Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?**|Majd Latah et.al.|[2612.03566](http://arxiv.org/abs/2612.03566)|
+|**2026-12-02**|**AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks**|Gardenia Liu et.al.|[2612.04598](http://arxiv.org/abs/2612.04598)|
 |**2026-12-01**|**Asymptotic Optimality of $cμ$-Rule for LLM Inference Scheduling under Memory Constraint**|Zhenghao Li et.al.|[2611.04807](http://arxiv.org/abs/2611.04807)|
 |**2026-12-01**|**Superfluid: Local AI Server for Distributed LLM Inference**|Prabod Rathnayaka et.al.|[2611.17753](http://arxiv.org/abs/2611.17753)|
 |**2026-12-01**|**Anchor: Amortized KV-Cache Compaction for Procedural Skills**|Weixing Wang et.al.|[2612.02283](http://arxiv.org/abs/2612.02283)|
@@ -35,7 +39,6 @@ _Updated on 2026.12.03_
 |**2026-11-29**|**SparseEngine: Sparse-First Inference Engine**|Jitai Hao et.al.|[2609.39068](http://arxiv.org/abs/2609.39068)|
 |**2026-11-29**|**Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding**|Chao Fang et.al.|[2611.39994_(CHI)](http://arxiv.org/abs/2611.39994)|
 |**2026-11-28**|**Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management**|Shengxuan Qiu et.al.|[2611.38943_(CHI)](http://arxiv.org/abs/2611.38943)|
-|**2026-11-28**|**JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference**|Zijian Wen et.al.|[2611.38629](http://arxiv.org/abs/2611.38629)|
 |**2026-11-27**|**Pacemaker: Keeping Training Fed in Long-Horizon Agentic RL via Progress-Driven Training-Rollout Co-Orchestration**|Songyun Qu et.al.|[2611.37166](http://arxiv.org/abs/2611.37166)|
 |**2026-11-27**|**WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs**|Zedong Liu et.al.|[2611.36893](http://arxiv.org/abs/2611.36893)|
 |**2026-11-27**|**EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization**|Haiyan Qin et.al.|[2611.37129_(CHI)](http://arxiv.org/abs/2611.37129)|
