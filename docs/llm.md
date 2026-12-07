@@ -6,14 +6,19 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.06_
+_Updated on 2026.12.07_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-04**|**CENT$: Cost-Efficient Token Serving at Scale**|Hakbeom Jang et.al.|[2612.07902](http://arxiv.org/abs/2612.07902)|
+|**2026-12-04**|**Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**|Runguo Li et.al.|[2612.07603_(ICML)](http://arxiv.org/abs/2612.07603)|
+|**2026-12-04**|**RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference**|Haoran Wang et.al.|[2612.07388](http://arxiv.org/abs/2612.07388)|
+|**2026-12-03**|**Sangam: Efficiently Serving Diffusion LLMs with the AR Stack**|Nitin Kedia et.al.|[2607.04206](http://arxiv.org/abs/2607.04206)|
 |**2026-12-03**|**XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**|Donghua Jiang et.al.|[2612.05921](http://arxiv.org/abs/2612.05921)|
 |**2026-12-03**|**Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix**|Ruozhuo Gan et.al.|[2612.05370](http://arxiv.org/abs/2612.05370)|
 |**2026-12-03**|**DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**|Nikhil Bhendawade et.al.|[2612.04814](http://arxiv.org/abs/2612.04814)|
 |**2026-12-03**|**xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference**|Ao Sun et.al.|[2612.05145](http://arxiv.org/abs/2612.05145)|
+|**2026-12-03**|**Pair-Decoupled Rotary Position Embeddings: Resolving Cross-Image Phase Collisions and 2D Collapse in Vision-Language Models**|Rishabh Patil et.al.|[2612.06572_(AAAI)](http://arxiv.org/abs/2612.06572)|
 |**2026-12-02**|**InferScale: GPU-Native KV Injection for Personalized LLM Serving**|Peter Li et.al.|[2607.27090](http://arxiv.org/abs/2607.27090)|
 |**2026-12-02**|**GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs**|Junjie Li et.al.|[2610.14754](http://arxiv.org/abs/2610.14754)|
 |**2026-12-02**|**AutoCache: Agentic Search for LLM Prefix Cache Compression**|Chi-Chih Chang et.al.|[2612.03651](http://arxiv.org/abs/2612.03651)|
@@ -458,7 +463,6 @@ _Updated on 2026.12.06_
 |**2026-07-07**|**FreqDepthKV: Frequency-Guided Depth Sharing for Robust KV Cache Compression in Long-Context LLM Inference**|Anna Córdoba et.al.|[2607.06519](http://arxiv.org/abs/2607.06519)|
 |**2026-07-06**|**Learning When to Attend: Conditional Memory Access for Long-Context LLMs**|Sakshi Choudhary et.al.|[2603.17484_(ICML)](http://arxiv.org/abs/2603.17484)|
 |**2026-07-06**|**When Words Predict Workload**|Anubhab Banerjee et.al.|[2607.04951_(ISS)](http://arxiv.org/abs/2607.04951)|
-|**2026-07-05**|**Sangam: Efficiently Serving Diffusion LLMs with the AR Stack**|Nitin Kedia et.al.|[2607.04206](http://arxiv.org/abs/2607.04206)|
 |**2026-07-04**|**Online Linear Programming for Multi-Objective Routing in LLM Serving**|Zixi Chen et.al.|[2607.03948](http://arxiv.org/abs/2607.03948)|
 |**2026-07-03**|**IndexMem: Learned KV-Cache Eviction with Latent Memory for Long-Context LLM Inference**|Xintong Yang et.al.|[2605.25475](http://arxiv.org/abs/2605.25475)|
 |**2026-07-03**|**KARA: Efficient Reasoning LLM Serving via Sliding-Window KV Cache Compression**|Shen Han et.al.|[2607.01237](http://arxiv.org/abs/2607.01237)|

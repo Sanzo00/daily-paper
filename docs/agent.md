@@ -6,14 +6,21 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.06_
+_Updated on 2026.12.07_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-04**|**CommitKV: Commit-Aligned KV Cache Compression for Multimodal Agents**|Weizhong Huang et.al.|[2608.07855](http://arxiv.org/abs/2608.07855)|
+|**2026-12-04**|**On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents (Extended Version)**|Brijesh Dongol et.al.|[2611.11506](http://arxiv.org/abs/2611.11506)|
+|**2026-12-04**|**TRACE: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference**|Qi Luo et.al.|[2611.34954_(AAAI)](http://arxiv.org/abs/2611.34954)|
+|**2026-12-04**|**CENT$: Cost-Efficient Token Serving at Scale**|Hakbeom Jang et.al.|[2612.07902](http://arxiv.org/abs/2612.07902)|
+|**2026-12-04**|**AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling**|Yu Yan et.al.|[2612.07180](http://arxiv.org/abs/2612.07180)|
+|**2026-12-04**|**CED-Loop: Depth Looping for Memory-Bound Decoder Inference**|Xinyu Nan et.al.|[2612.07005](http://arxiv.org/abs/2612.07005)|
 |**2026-12-03**|**Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review**|Gurjot Singh et.al.|[2612.03697_(NeurIPS)](http://arxiv.org/abs/2612.03697)|
 |**2026-12-03**|**JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference**|Zijian Wen et.al.|[2611.38629](http://arxiv.org/abs/2611.38629)|
 |**2026-12-03**|**RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement**|Tianyuan Wu et.al.|[2612.05815](http://arxiv.org/abs/2612.05815)|
 |**2026-12-03**|**CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion**|Houze Zhu et.al.|[2612.05037](http://arxiv.org/abs/2612.05037)|
+|**2026-12-03**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
 |**2026-12-02**|**AutoCache: Agentic Search for LLM Prefix Cache Compression**|Chi-Chih Chang et.al.|[2612.03651](http://arxiv.org/abs/2612.03651)|
 |**2026-12-02**|**Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?**|Majd Latah et.al.|[2612.03566](http://arxiv.org/abs/2612.03566)|
 |**2026-12-02**|**AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks**|Gardenia Liu et.al.|[2612.04598](http://arxiv.org/abs/2612.04598)|
@@ -54,7 +61,6 @@ _Updated on 2026.12.06_
 |**2026-11-25**|**Letting Models Manage Their Own Context: Where We Stand**|Alessio Devoto et.al.|[2611.34147](http://arxiv.org/abs/2611.34147)|
 |**2026-11-25**|**When, Which, and What to Fork: The Launch-Policy Design Space for LLM Agents**|Zirui Wang et.al.|[2611.35172_(SOCC)](http://arxiv.org/abs/2611.35172)|
 |**2026-11-25**|**Interactive Compiler Scheduling by Navigation**|Evan Williams et.al.|[2611.35064](http://arxiv.org/abs/2611.35064)|
-|**2026-11-24**|**CommitKV: Commit-Aligned KV Cache Compression for Multimodal Agents**|Weizhong Huang et.al.|[2608.07855](http://arxiv.org/abs/2608.07855)|
 |**2026-11-24**|**Safe to Omit, Worth Omitting? Keeping the Answer and Cutting Latency When an LLM Agent Skips Another's Message**|Xinyang Li et.al.|[2611.23570_(ATC)](http://arxiv.org/abs/2611.23570)|
 |**2026-11-24**|**LLM-based Personalized Travel Planner**|Amandi Nimasha et.al.|[2611.25531](http://arxiv.org/abs/2611.25531)|
 |**2026-11-24**|**LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving**|Wentao Zhu et.al.|[2611.32954](http://arxiv.org/abs/2611.32954)|
@@ -127,7 +133,6 @@ _Updated on 2026.12.06_
 |**2026-11-09**|**SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving**|Haoran Qiu et.al.|[2611.13176](http://arxiv.org/abs/2611.13176)|
 |**2026-11-08**|**Verify Before You Fetch: Reliable KV Cache Compression for LLM Inference**|Devanshu Jha et.al.|[2611.11319](http://arxiv.org/abs/2611.11319)|
 |**2026-11-08**|**InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure**| InfraRSI Team et.al.|[2611.11558](http://arxiv.org/abs/2611.11558)|
-|**2026-11-08**|**On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents**|Brijesh Dongol et.al.|[2611.11506](http://arxiv.org/abs/2611.11506)|
 |**2026-11-07**|**In Search of Lost Time: Temporal Competence in Large Language Models**|Ryan Liu et.al.|[2611.10536](http://arxiv.org/abs/2611.10536)|
 |**2026-11-07**|**Crustify: Repository-Level Generation of Safe Rust Bindings with LLM Agents and Coverage-Guided Testing**|Marius Momeu et.al.|[2611.10394](http://arxiv.org/abs/2611.10394)|
 |**2026-11-06**|**CacheGraft: Enhancing Retrieval-Augmented Generation via Latent-Space Document Enrichment**|Vihan Lakshman et.al.|[2611.07393_(CIKM)](http://arxiv.org/abs/2611.07393)|
@@ -400,7 +405,6 @@ _Updated on 2026.12.06_
 |**2026-07-30**|**A Policy-Driven Runtime Layer for Agentic LLM Serving**|Rui Zhang et.al.|[2605.27744](http://arxiv.org/abs/2605.27744)|
 |**2026-07-30**|**VISA: A Structured Description Protocol for Agent-Based Simulation Models Towards Machine Reproducibility**|Zhou He et.al.|[2607.28027](http://arxiv.org/abs/2607.28027)|
 |**2026-07-30**|**RELIC: Revealed Principles for Learning Interpretable Composable Skills in Multi-Agent Planning**|Nguyen Viet Tuan Kiet et.al.|[2607.16745_(CHI)](http://arxiv.org/abs/2607.16745)|
-|**2026-07-30**|**Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference**|Qi Luo et.al.|[2611.34954](http://arxiv.org/abs/2611.34954)|
 |**2026-07-29**|**DualDecoder: Accelerate Long Context LLM Inference by Predictive Prefetch**|Zuning Liang et.al.|[2607.26475](http://arxiv.org/abs/2607.26475)|
 |**2026-07-29**|**PowerAtlas: Towards Electricity-Computing Co-Scheduling for Power Systems**|Kaiwen Jiang et.al.|[2607.26710](http://arxiv.org/abs/2607.26710)|
 |**2026-07-29**|**NELSSA: A GPU-PNM Heterogeneous System for Mixed-Length LLM Serving via Length-based Request Placement**|Sookyung Choi et.al.|[2607.26633_(CHI)](http://arxiv.org/abs/2607.26633)|
