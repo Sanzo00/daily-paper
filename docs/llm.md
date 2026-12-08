@@ -10,8 +10,18 @@ _Updated on 2026.12.08_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-07**|**TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving**|Hongqiu Ni et.al.|[2608.25523_(AAAI)](http://arxiv.org/abs/2608.25523)|
+|**2026-12-07**|**Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**|Runguo Li et.al.|[2612.07603](http://arxiv.org/abs/2612.07603)|
+|**2026-12-07**|**Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**|Siran Liu et.al.|[2612.11674](http://arxiv.org/abs/2612.11674)|
+|**2026-12-07**|**Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover**|Abhishek Malvankar et.al.|[2612.11419](http://arxiv.org/abs/2612.11419)|
+|**2026-12-07**|**SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload**|Jie Dai et.al.|[2612.11196](http://arxiv.org/abs/2612.11196)|
+|**2026-12-07**|**AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure**| Guang et.al.|[2612.10291](http://arxiv.org/abs/2612.10291)|
+|**2026-12-07**|**LoopMax: Aggressive Speculative Decoding for Looped Transformers**|Haiquan Lu et.al.|[2612.11533](http://arxiv.org/abs/2612.11533)|
+|**2026-12-06**|**A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model**|Ke Zhang et.al.|[2611.41820](http://arxiv.org/abs/2611.41820)|
+|**2026-12-06**|**MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving**|Weiqi Xu et.al.|[2612.09588](http://arxiv.org/abs/2612.09588)|
+|**2026-12-06**|**Making Self-Play Generalize for LLM Recursive Self-Improvement**|Xiaoxian Duan et.al.|[2612.09570](http://arxiv.org/abs/2612.09570)|
+|**2026-12-05**|**Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms**|Ayan Bandyopadhyay et.al.|[2612.08683](http://arxiv.org/abs/2612.08683)|
 |**2026-12-04**|**CENT$: Cost-Efficient Token Serving at Scale**|Hakbeom Jang et.al.|[2612.07902](http://arxiv.org/abs/2612.07902)|
-|**2026-12-04**|**Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**|Runguo Li et.al.|[2612.07603_(ICML)](http://arxiv.org/abs/2612.07603)|
 |**2026-12-04**|**RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference**|Haoran Wang et.al.|[2612.07388](http://arxiv.org/abs/2612.07388)|
 |**2026-12-03**|**Sangam: Efficiently Serving Diffusion LLMs with the AR Stack**|Nitin Kedia et.al.|[2607.04206](http://arxiv.org/abs/2607.04206)|
 |**2026-12-03**|**XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**|Donghua Jiang et.al.|[2612.05921](http://arxiv.org/abs/2612.05921)|
@@ -34,7 +44,6 @@ _Updated on 2026.12.08_
 |**2026-12-01**|**Anchor: Amortized KV-Cache Compaction for Procedural Skills**|Weixing Wang et.al.|[2612.02283](http://arxiv.org/abs/2612.02283)|
 |**2026-11-30**|**Cross-Modal StateKV Injection for Communication in Multi-LLM Systems across Temporal Segments**|Xiaoqian Zhang et.al.|[2611.22304_(DATE)](http://arxiv.org/abs/2611.22304)|
 |**2026-11-30**|**FOREST: Coordinating Tree-based HBF, RRAM, and HBM for Efficient Speculative LLM Inference**|Hao Ding et.al.|[2611.27701](http://arxiv.org/abs/2611.27701)|
-|**2026-11-30**|**A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model**|Ke Zhang et.al.|[2611.41820_(NeurIPS)](http://arxiv.org/abs/2611.41820)|
 |**2026-11-30**|**HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question**|Qingsen Ma et.al.|[2611.41395](http://arxiv.org/abs/2611.41395)|
 |**2026-11-30**|**KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches**|Hangyu Liang et.al.|[2611.40469](http://arxiv.org/abs/2611.40469)|
 |**2026-11-30**|**TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving**|Yi Sun et.al.|[2611.40457](http://arxiv.org/abs/2611.40457)|
@@ -374,7 +383,6 @@ _Updated on 2026.12.08_
 |**2026-08-31**|**Strong Drafts Need Compact Memories: Long-Context Speculative Decoding with Compressed KV Cache**|Tong Yuan et.al.|[2608.30252_(EMNLP)](http://arxiv.org/abs/2608.30252)|
 |**2026-08-28**|**Parser States Already Know: Structure-Conditioned KV Persistence for Structured Generation**|Linze Wu et.al.|[2608.28276](http://arxiv.org/abs/2608.28276)|
 |**2026-08-27**|**VPP: Virtual Pipeline Parallelism for Efficient Chunked Prefill in Long-Context LLM Inference**|Yan Shi et.al.|[2608.26523](http://arxiv.org/abs/2608.26523)|
-|**2026-08-26**|**TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving**|Hongqiu Ni et.al.|[2608.25523](http://arxiv.org/abs/2608.25523)|
 |**2026-08-25**|**More GPUs or a Smaller Cache? Tensor Parallelism versus KV Compression for Memory-Bound LLM Serving**|Srikanta Datta Tumkur et.al.|[2608.23962](http://arxiv.org/abs/2608.23962)|
 |**2026-08-24**|**WnW: Waxing-and-Waning KV Cache for Long-Form Speech LLMs**|Yiming Yao et.al.|[2608.22704_(EMNLP)](http://arxiv.org/abs/2608.22704)|
 |**2026-08-24**|**Beyond Factual Knowledge: Benchmarking and Learning Step-Level Procedural Rule Reasoning in Large Language Models**|Bohan Yu et.al.|[2608.22753_(EMNLP)](http://arxiv.org/abs/2608.22753)|

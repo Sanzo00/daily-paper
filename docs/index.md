@@ -10,10 +10,10 @@ _Updated on 2026.12.08_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-07**|**Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples**|Afshin Sadeghi et.al.|[2612.06456_(ACL)](http://arxiv.org/abs/2612.06456)|
 |**2026-12-04**|**Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking**|Jeewoo Yoon et.al.|[2612.06892_(AAAI)](http://arxiv.org/abs/2612.06892)|
 |**2026-12-03**|**PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium**|Zhangming Niu et.al.|[2612.05509](http://arxiv.org/abs/2612.05509)|
 |**2026-12-03**|**Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning**|Qunhui Zhang et.al.|[2612.05414_(SC)](http://arxiv.org/abs/2612.05414)|
-|**2026-12-03**|**Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples**|Afshin Sadeghi et.al.|[2612.06456_(ACL)](http://arxiv.org/abs/2612.06456)|
 |**2026-12-01**|**CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling**|Yanting Chen et.al.|[2612.01288](http://arxiv.org/abs/2612.01288)|
 |**2026-12-01**|**Towards LLM-KG Symbiosis for Reducing Factual Hallucinations**|Tommaso Dolci et.al.|[2612.01543_(EDBT)](http://arxiv.org/abs/2612.01543)|
 |**2026-12-01**|**Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models**|Haowen Wan et.al.|[2612.01614](http://arxiv.org/abs/2612.01614)|
