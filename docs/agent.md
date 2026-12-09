@@ -6,10 +6,11 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.08_
+_Updated on 2026.12.09_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-08**|**Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation**|Wanying He et.al.|[2612.12613](http://arxiv.org/abs/2612.12613)|
 |**2026-12-07**|**TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving**|Hongqiu Ni et.al.|[2608.25523_(AAAI)](http://arxiv.org/abs/2608.25523)|
 |**2026-12-07**|**Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**|Siran Liu et.al.|[2612.11674](http://arxiv.org/abs/2612.11674)|
 |**2026-12-07**|**Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover**|Abhishek Malvankar et.al.|[2612.11419](http://arxiv.org/abs/2612.11419)|
@@ -17,6 +18,8 @@ _Updated on 2026.12.08_
 |**2026-12-07**|**SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents**|Xiaozhe Yao et.al.|[2612.11230](http://arxiv.org/abs/2612.11230)|
 |**2026-12-07**|**MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**| MiniMax et.al.|[2612.11484](http://arxiv.org/abs/2612.11484)|
 |**2026-12-07**|**A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference**|Liangzhao Chen et.al.|[2612.10360](http://arxiv.org/abs/2612.10360)|
+|**2026-12-07**|**FlashMEM: Bridging Agent Memory and Efficient LLM Inference**|Huanming Shen et.al.|[2612.11982](http://arxiv.org/abs/2612.11982)|
+|**2026-12-07**|**A Verifiable Agentic Shuttling-Based Quantum Compiler for Reconfigurable Atom Arrays with Neutral-Atom MLIR**|Khushbo Qayyum et.al.|[2612.12096](http://arxiv.org/abs/2612.12096)|
 |**2026-12-06**|**A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model**|Ke Zhang et.al.|[2611.41820](http://arxiv.org/abs/2611.41820)|
 |**2026-12-06**|**RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers**|Tianyuan Wu et.al.|[2612.05815](http://arxiv.org/abs/2612.05815)|
 |**2026-12-06**|**MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving**|Weiqi Xu et.al.|[2612.09588](http://arxiv.org/abs/2612.09588)|
@@ -92,6 +95,7 @@ _Updated on 2026.12.08_
 |**2026-11-20**|**Agentic Coding in the Wild: Characterizing GitHub Copilot Traces at Production Scale**|Banruo Liu et.al.|[2608.00101](http://arxiv.org/abs/2608.00101)|
 |**2026-11-20**|**Contexture: Runtime Context Eviction for High-Throughput Agent Serving**|Colin Hong et.al.|[2611.26980](http://arxiv.org/abs/2611.26980)|
 |**2026-11-20**|**Schedule, Rank, Profile: Continuous Evaluation of LLM Agents in Games**|Martyna Plomecka et.al.|[2611.28368](http://arxiv.org/abs/2611.28368)|
+|**2026-11-20**|**A Large-Scale Characterization of Human-Driven Agentic Workloads**|William Nixon et.al.|[2612.11778](http://arxiv.org/abs/2612.11778)|
 |**2026-11-19**|**DeepEdu-F: A Framework for Efficient and Scalable Agentic LLMs in Vietnamese Education**|Quang Nguyen et.al.|[2609.31568](http://arxiv.org/abs/2609.31568)|
 |**2026-11-19**|**Characterizing High Bandwidth Flash for LLM Serving**|Zack Yu et.al.|[2609.39131_(DATE)](http://arxiv.org/abs/2609.39131)|
 |**2026-11-19**|**TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management and Layer-Wise Streaming**|Jinbin Luo et.al.|[2611.26619](http://arxiv.org/abs/2611.26619)|

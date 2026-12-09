@@ -6,10 +6,11 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.08_
+_Updated on 2026.12.09_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-08**|**Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference**|Shing Wai Pun et.al.|[2611.23339](http://arxiv.org/abs/2611.23339)|
 |**2026-12-07**|**TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving**|Hongqiu Ni et.al.|[2608.25523_(AAAI)](http://arxiv.org/abs/2608.25523)|
 |**2026-12-07**|**Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**|Runguo Li et.al.|[2612.07603](http://arxiv.org/abs/2612.07603)|
 |**2026-12-07**|**Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**|Siran Liu et.al.|[2612.11674](http://arxiv.org/abs/2612.11674)|
@@ -17,6 +18,9 @@ _Updated on 2026.12.08_
 |**2026-12-07**|**SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload**|Jie Dai et.al.|[2612.11196](http://arxiv.org/abs/2612.11196)|
 |**2026-12-07**|**AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure**| Guang et.al.|[2612.10291](http://arxiv.org/abs/2612.10291)|
 |**2026-12-07**|**LoopMax: Aggressive Speculative Decoding for Looped Transformers**|Haiquan Lu et.al.|[2612.11533](http://arxiv.org/abs/2612.11533)|
+|**2026-12-07**|**Rearchitecting the KV Cache for On-CPU LLM Serving**|Gyuyeong Kim et.al.|[2612.12029](http://arxiv.org/abs/2612.12029)|
+|**2026-12-07**|**FlashMEM: Bridging Agent Memory and Efficient LLM Inference**|Huanming Shen et.al.|[2612.11982](http://arxiv.org/abs/2612.11982)|
+|**2026-12-07**|**LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache**|Rui Yang et.al.|[2612.12010](http://arxiv.org/abs/2612.12010)|
 |**2026-12-06**|**A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model**|Ke Zhang et.al.|[2611.41820](http://arxiv.org/abs/2611.41820)|
 |**2026-12-06**|**MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving**|Weiqi Xu et.al.|[2612.09588](http://arxiv.org/abs/2612.09588)|
 |**2026-12-06**|**Making Self-Play Generalize for LLM Recursive Self-Improvement**|Xiaoxian Duan et.al.|[2612.09570](http://arxiv.org/abs/2612.09570)|
@@ -92,6 +96,7 @@ _Updated on 2026.12.08_
 |**2026-11-21**|**Selective ROM Weight Storage for Responsive LLM Control on Edge Robots**|Boxiang Song et.al.|[2611.28563](http://arxiv.org/abs/2611.28563)|
 |**2026-11-20**|**Contexture: Runtime Context Eviction for High-Throughput Agent Serving**|Colin Hong et.al.|[2611.26980](http://arxiv.org/abs/2611.26980)|
 |**2026-11-20**|**Do Language Models Know Which Words Steer Their Reasoning?**|Yanbei Jiang et.al.|[2611.27317](http://arxiv.org/abs/2611.27317)|
+|**2026-11-20**|**A Large-Scale Characterization of Human-Driven Agentic Workloads**|William Nixon et.al.|[2612.11778](http://arxiv.org/abs/2612.11778)|
 |**2026-11-19**|**TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks**|Hanzhang Shen et.al.|[2605.17170_(NeurIPS)](http://arxiv.org/abs/2605.17170)|
 |**2026-11-19**|**DeepEdu-F: A Framework for Efficient and Scalable Agentic LLMs in Vietnamese Education**|Quang Nguyen et.al.|[2609.31568](http://arxiv.org/abs/2609.31568)|
 |**2026-11-19**|**Characterizing High Bandwidth Flash for LLM Serving**|Zack Yu et.al.|[2609.39131_(DATE)](http://arxiv.org/abs/2609.39131)|
@@ -110,7 +115,6 @@ _Updated on 2026.12.08_
 |**2026-11-17**|**From Token Changes to Task Failures: Bit Flips in a Shared KV-Cache Block**|Yuji Yamamoto et.al.|[2611.22243_(CRYPTO)](http://arxiv.org/abs/2611.22243)|
 |**2026-11-17**|**HyCoInfer: Cloud-Edge Collaborative Inference for Large Language Models on Heterogeneous GPU-FPGA Architectures**|Zewen Huang et.al.|[2611.22086](http://arxiv.org/abs/2611.22086)|
 |**2026-11-17**|**TAILROLL: Tail-Aware Rollout Acceleration for RL-Based LLM Post-Training**|Niloofar Gholipour et.al.|[2611.22206](http://arxiv.org/abs/2611.22206)|
-|**2026-11-17**|**Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference**|Shing Wai Pun et.al.|[2611.23339](http://arxiv.org/abs/2611.23339)|
 |**2026-11-17**|**Arbor: How Search Policy Shapes Agent Behavior in System Optimization**|Neha Prakriya et.al.|[2606.12563](http://arxiv.org/abs/2606.12563)|
 |**2026-11-16**|**PriorityFEC: Deadline-Aware Streaming FEC for KV-Cache Handoff in Edge Multi-Agent Systems**|Han Shen et.al.|[2610.21390](http://arxiv.org/abs/2610.21390)|
 |**2026-11-16**|**The SIMPLE Law for Energy Cost of LLM Inference**|Hiari Pizzini Cavagna et.al.|[2611.03330](http://arxiv.org/abs/2611.03330)|
