@@ -10,10 +10,13 @@ _Updated on 2026.12.09_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-08**|**Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover**|Abhishek Malvankar et.al.|[2612.11419](http://arxiv.org/abs/2612.11419)|
 |**2026-12-08**|**Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation**|Wanying He et.al.|[2612.12613](http://arxiv.org/abs/2612.12613)|
+|**2026-12-08**|**TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale**|Dongha Yoon et.al.|[2612.13607](http://arxiv.org/abs/2612.13607)|
+|**2026-12-08**|**Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency**|Gianluca De Stefano et.al.|[2612.13578](http://arxiv.org/abs/2612.13578)|
+|**2026-12-08**|**When Does Evaluation-Policy Self-Rewriting Pay Off? Scheduling Dominance, Structural-Prior Erosion, and Guarded Code Adaptation**|Hanrui Wang et.al.|[2612.13251](http://arxiv.org/abs/2612.13251)|
 |**2026-12-07**|**TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving**|Hongqiu Ni et.al.|[2608.25523_(AAAI)](http://arxiv.org/abs/2608.25523)|
 |**2026-12-07**|**Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**|Siran Liu et.al.|[2612.11674](http://arxiv.org/abs/2612.11674)|
-|**2026-12-07**|**Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover**|Abhishek Malvankar et.al.|[2612.11419](http://arxiv.org/abs/2612.11419)|
 |**2026-12-07**|**SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload**|Jie Dai et.al.|[2612.11196](http://arxiv.org/abs/2612.11196)|
 |**2026-12-07**|**SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents**|Xiaozhe Yao et.al.|[2612.11230](http://arxiv.org/abs/2612.11230)|
 |**2026-12-07**|**MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**| MiniMax et.al.|[2612.11484](http://arxiv.org/abs/2612.11484)|
