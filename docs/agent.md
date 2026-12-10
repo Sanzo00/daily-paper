@@ -6,10 +6,16 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.09_
+_Updated on 2026.12.10_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-09**|**UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
+|**2026-12-09**|**CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving**|Yanhang Shi et.al.|[2612.14381](http://arxiv.org/abs/2612.14381)|
+|**2026-12-09**|**Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse**|Karthik Namboori et.al.|[2612.14344](http://arxiv.org/abs/2612.14344)|
+|**2026-12-09**|**Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope**|Minghao Gan et.al.|[2612.14202](http://arxiv.org/abs/2612.14202)|
+|**2026-12-09**|**Fairness in Cooperative Coevolution: Ownership, Order, and Share**|Shengchang Li et.al.|[2612.15159_(AAAI)](http://arxiv.org/abs/2612.15159)|
+|**2026-12-09**|**ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation**|Jiahao Wang et.al.|[2612.14428](http://arxiv.org/abs/2612.14428)|
 |**2026-12-08**|**Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover**|Abhishek Malvankar et.al.|[2612.11419](http://arxiv.org/abs/2612.11419)|
 |**2026-12-08**|**Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation**|Wanying He et.al.|[2612.12613](http://arxiv.org/abs/2612.12613)|
 |**2026-12-08**|**TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale**|Dongha Yoon et.al.|[2612.13607](http://arxiv.org/abs/2612.13607)|

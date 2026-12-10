@@ -6,11 +6,12 @@ nav_order: 3
 
 # GNN Papers
 
-_Updated on 2026.12.09_
+_Updated on 2026.12.10_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
-|**2026-12-08**|**GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer**|Minwei Zhao et.al.|[2612.13178_(AAAI)](http://arxiv.org/abs/2612.13178)|
+|**2026-12-09**|**GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer**|Minwei Zhao et.al.|[2612.13178_(AAAI)](http://arxiv.org/abs/2612.13178)|
+|**2026-12-09**|**Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors**|Arthur Michon et.al.|[2612.14718](http://arxiv.org/abs/2612.14718)|
 |**2026-11-25**|**Scalable Heterogeneous Graph Foundation Models for Data-Driven Optimal Power Flow in Smart Grids**|Massimiliano Lupo Pasini et.al.|[2605.23194](http://arxiv.org/abs/2605.23194)|
 |**2026-11-22**|**Graph Neural Networks for Accurate Quasiparticle Energy Levels in Large Supercells of Transition Metal Dichalcogenides**|Rafael R. Del Grande et.al.|[2611.29349](http://arxiv.org/abs/2611.29349)|
 |**2026-11-19**|**Phantom of the Masquerade: Graph Neural Network-Based Detection of Masquerade Attacks in Controller Area Networks**|Nehal Ameen et.al.|[2611.26094](http://arxiv.org/abs/2611.26094)|

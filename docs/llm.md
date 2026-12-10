@@ -6,14 +6,29 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.09_
+_Updated on 2026.12.10_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-09**|**XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**|Donghua Jiang et.al.|[2612.05921](http://arxiv.org/abs/2612.05921)|
+|**2026-12-09**|**UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
+|**2026-12-09**|**KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs**|Zhuoran Li et.al.|[2612.15049](http://arxiv.org/abs/2612.15049)|
+|**2026-12-09**|**Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving**|Tiancheng Zhang et.al.|[2612.14893](http://arxiv.org/abs/2612.14893)|
+|**2026-12-09**|**Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU**|Chenxuan Yao et.al.|[2612.14543](http://arxiv.org/abs/2612.14543)|
+|**2026-12-09**|**CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving**|Yanhang Shi et.al.|[2612.14381](http://arxiv.org/abs/2612.14381)|
+|**2026-12-09**|**Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse**|Karthik Namboori et.al.|[2612.14344](http://arxiv.org/abs/2612.14344)|
+|**2026-12-09**|**Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope**|Minghao Gan et.al.|[2612.14202](http://arxiv.org/abs/2612.14202)|
+|**2026-12-09**|**DipMem: Hour-Scale Narrative Video Generation via Text-Guided Retrieval of Diversity-Preserving Memory**|Qixin Hu et.al.|[2612.14514](http://arxiv.org/abs/2612.14514)|
+|**2026-12-09**|**AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference**|Quan Li et.al.|[2612.14279_(AAAI)](http://arxiv.org/abs/2612.14279)|
+|**2026-12-09**|**StateCake: Compiling Versioned Recurrent State for Branched LLM Inference**|Feiyang Wu et.al.|[2612.14411](http://arxiv.org/abs/2612.14411)|
 |**2026-12-08**|**Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference**|Shing Wai Pun et.al.|[2611.23339](http://arxiv.org/abs/2611.23339)|
+|**2026-12-08**|**Faster than FP8 Without FP4 Hardware: 4-bit KV-Cache Decoding on Hopper GPUs**|Jian Zhang et.al.|[2611.30027_(ISS)](http://arxiv.org/abs/2611.30027)|
 |**2026-12-08**|**Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover**|Abhishek Malvankar et.al.|[2612.11419](http://arxiv.org/abs/2612.11419)|
 |**2026-12-08**|**TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale**|Dongha Yoon et.al.|[2612.13607](http://arxiv.org/abs/2612.13607)|
 |**2026-12-08**|**dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving**|Mona Moghadampanah et.al.|[2612.13541](http://arxiv.org/abs/2612.13541)|
+|**2026-12-08**|**Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving**|Srinivasan Subramanian et.al.|[2612.13943](http://arxiv.org/abs/2612.13943)|
+|**2026-12-08**|**BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores**|Liang Qiao et.al.|[2612.13790](http://arxiv.org/abs/2612.13790)|
+|**2026-12-08**|**BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts**|Yu Mao et.al.|[2612.14014](http://arxiv.org/abs/2612.14014)|
 |**2026-12-07**|**TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving**|Hongqiu Ni et.al.|[2608.25523_(AAAI)](http://arxiv.org/abs/2608.25523)|
 |**2026-12-07**|**Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**|Runguo Li et.al.|[2612.07603](http://arxiv.org/abs/2612.07603)|
 |**2026-12-07**|**Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**|Siran Liu et.al.|[2612.11674](http://arxiv.org/abs/2612.11674)|
@@ -30,11 +45,11 @@ _Updated on 2026.12.09_
 |**2026-12-04**|**CENT$: Cost-Efficient Token Serving at Scale**|Hakbeom Jang et.al.|[2612.07902](http://arxiv.org/abs/2612.07902)|
 |**2026-12-04**|**RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference**|Haoran Wang et.al.|[2612.07388](http://arxiv.org/abs/2612.07388)|
 |**2026-12-03**|**Sangam: Efficiently Serving Diffusion LLMs with the AR Stack**|Nitin Kedia et.al.|[2607.04206](http://arxiv.org/abs/2607.04206)|
-|**2026-12-03**|**XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**|Donghua Jiang et.al.|[2612.05921](http://arxiv.org/abs/2612.05921)|
 |**2026-12-03**|**Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix**|Ruozhuo Gan et.al.|[2612.05370](http://arxiv.org/abs/2612.05370)|
 |**2026-12-03**|**DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**|Nikhil Bhendawade et.al.|[2612.04814](http://arxiv.org/abs/2612.04814)|
 |**2026-12-03**|**xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference**|Ao Sun et.al.|[2612.05145](http://arxiv.org/abs/2612.05145)|
 |**2026-12-03**|**Pair-Decoupled Rotary Position Embeddings: Resolving Cross-Image Phase Collisions and 2D Collapse in Vision-Language Models**|Rishabh Patil et.al.|[2612.06572_(AAAI)](http://arxiv.org/abs/2612.06572)|
+|**2026-12-03**|**Async Attention**|Jonas Knupp et.al.|[2612.13771](http://arxiv.org/abs/2612.13771)|
 |**2026-12-02**|**InferScale: GPU-Native KV Injection for Personalized LLM Serving**|Peter Li et.al.|[2607.27090](http://arxiv.org/abs/2607.27090)|
 |**2026-12-02**|**GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs**|Junjie Li et.al.|[2610.14754](http://arxiv.org/abs/2610.14754)|
 |**2026-12-02**|**AutoCache: Agentic Search for LLM Prefix Cache Compression**|Chi-Chih Chang et.al.|[2612.03651](http://arxiv.org/abs/2612.03651)|
@@ -61,7 +76,6 @@ _Updated on 2026.12.09_
 |**2026-11-29**|**MemOnce: A Scalable Memory Architecture for Large Language Models**|Chang Nie et.al.|[2611.27973](http://arxiv.org/abs/2611.27973)|
 |**2026-11-29**|**AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites**|Hung-chun Lin et.al.|[2611.40049](http://arxiv.org/abs/2611.40049)|
 |**2026-11-29**|**HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference**|Tenghao Zhao et.al.|[2611.39751](http://arxiv.org/abs/2611.39751)|
-|**2026-11-29**|**Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware**|Jian Zhang et.al.|[2611.30027](http://arxiv.org/abs/2611.30027)|
 |**2026-11-29**|**DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training**|Tianhao Hu et.al.|[2604.26256](http://arxiv.org/abs/2604.26256)|
 |**2026-11-29**|**Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding**|Chao Fang et.al.|[2611.39994_(CHI)](http://arxiv.org/abs/2611.39994)|
 |**2026-11-28**|**ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models**|Yingwei Song et.al.|[2611.39144](http://arxiv.org/abs/2611.39144)|
