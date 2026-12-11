@@ -6,10 +6,11 @@ nav_order: 3
 
 # GNN Papers
 
-_Updated on 2026.12.10_
+_Updated on 2026.12.11_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-10**|**DAM: Accelerating Out-of-Core GNN Training by Co-Optimizing Feature Access Shaping and NVMe Command Formation**|Gongqingjian Jiang et.al.|[2612.16987](http://arxiv.org/abs/2612.16987)|
 |**2026-12-09**|**GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer**|Minwei Zhao et.al.|[2612.13178_(AAAI)](http://arxiv.org/abs/2612.13178)|
 |**2026-12-09**|**Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors**|Arthur Michon et.al.|[2612.14718](http://arxiv.org/abs/2612.14718)|
 |**2026-11-25**|**Scalable Heterogeneous Graph Foundation Models for Data-Driven Optimal Power Flow in Smart Grids**|Massimiliano Lupo Pasini et.al.|[2605.23194](http://arxiv.org/abs/2605.23194)|

@@ -6,10 +6,18 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.10_
+_Updated on 2026.12.11_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-10**|**Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation**|Sentao Miao et.al.|[2611.34584](http://arxiv.org/abs/2611.34584)|
+|**2026-12-10**|**MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking**|Boou Jiang et.al.|[2612.16618](http://arxiv.org/abs/2612.16618)|
+|**2026-12-10**|**Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks**|Zeshen Li et.al.|[2612.16402](http://arxiv.org/abs/2612.16402)|
+|**2026-12-10**|**CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training**|Zhiqiang Tan et.al.|[2612.16393](http://arxiv.org/abs/2612.16393)|
+|**2026-12-10**|**KVCC: Compiling KV Cache Optimizations into Production Inference Engines**|Yuyang Huang et.al.|[2612.16243](http://arxiv.org/abs/2612.16243)|
+|**2026-12-10**|**Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving**|Chaofan Ling et.al.|[2612.16206](http://arxiv.org/abs/2612.16206)|
+|**2026-12-10**|**BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving**|Qijing Li et.al.|[2612.16196](http://arxiv.org/abs/2612.16196)|
+|**2026-12-10**|**RePrism: An Efficient LLM Serving System Exploiting Request Dependencies and Reuse Opportunities to Guide Scheduling and Caching**|Xijiang Shen et.al.|[2611.32545](http://arxiv.org/abs/2611.32545)|
 |**2026-12-09**|**XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**|Donghua Jiang et.al.|[2612.05921](http://arxiv.org/abs/2612.05921)|
 |**2026-12-09**|**UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
 |**2026-12-09**|**KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs**|Zhuoran Li et.al.|[2612.15049](http://arxiv.org/abs/2612.15049)|
@@ -21,6 +29,8 @@ _Updated on 2026.12.10_
 |**2026-12-09**|**DipMem: Hour-Scale Narrative Video Generation via Text-Guided Retrieval of Diversity-Preserving Memory**|Qixin Hu et.al.|[2612.14514](http://arxiv.org/abs/2612.14514)|
 |**2026-12-09**|**AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference**|Quan Li et.al.|[2612.14279_(AAAI)](http://arxiv.org/abs/2612.14279)|
 |**2026-12-09**|**StateCake: Compiling Versioned Recurrent State for Branched LLM Inference**|Feiyang Wu et.al.|[2612.14411](http://arxiv.org/abs/2612.14411)|
+|**2026-12-09**|**Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters**|Haoran Wu et.al.|[2612.15798](http://arxiv.org/abs/2612.15798)|
+|**2026-12-09**|**Loom: Workflow-Aware Network Scheduling for Agentic LLM Pipelines**|Mingyu Kang et.al.|[2612.15709](http://arxiv.org/abs/2612.15709)|
 |**2026-12-08**|**Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference**|Shing Wai Pun et.al.|[2611.23339](http://arxiv.org/abs/2611.23339)|
 |**2026-12-08**|**Faster than FP8 Without FP4 Hardware: 4-bit KV-Cache Decoding on Hopper GPUs**|Jian Zhang et.al.|[2611.30027_(ISS)](http://arxiv.org/abs/2611.30027)|
 |**2026-12-08**|**Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover**|Abhishek Malvankar et.al.|[2612.11419](http://arxiv.org/abs/2612.11419)|
@@ -92,7 +102,6 @@ _Updated on 2026.12.10_
 |**2026-11-26**|**TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design**|Zhuohang Bian et.al.|[2611.35704](http://arxiv.org/abs/2611.35704)|
 |**2026-11-26**|**Dovetail: Enabling FP4 KV Cache for Efficient LLM Serving on FP8-Capable GPUs**|Chengxi Liao et.al.|[2612.04377](http://arxiv.org/abs/2612.04377)|
 |**2026-11-25**|**Exact on Paper: Which LLM Serving Shortcuts Flip Graded Answers, Measured Against the Noise of Reordering the Same Requests**|Sharven Rane et.al.|[2611.29663_(CHI)](http://arxiv.org/abs/2611.29663)|
-|**2026-11-25**|**Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation**|Sentao Miao et.al.|[2611.34584](http://arxiv.org/abs/2611.34584)|
 |**2026-11-25**|**TigerTTS: Draft-Guided Multi-Frame Parallel Speech-Token Language Model for Fast and Robust Text-to-Speech**|Dewei Kong et.al.|[2611.34241](http://arxiv.org/abs/2611.34241)|
 |**2026-11-25**|**When, Which, and What to Fork: The Launch-Policy Design Space for LLM Agents**|Zirui Wang et.al.|[2611.35172_(SOCC)](http://arxiv.org/abs/2611.35172)|
 |**2026-11-24**|**LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving**|Wentao Zhu et.al.|[2611.32954](http://arxiv.org/abs/2611.32954)|
