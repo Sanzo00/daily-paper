@@ -6,7 +6,7 @@ nav_order: 5
 
 # Memory Papers
 
-_Updated on 2026.12.11_
+_Updated on 2026.12.12_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
