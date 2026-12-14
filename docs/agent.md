@@ -6,10 +6,16 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.13_
+_Updated on 2026.12.14_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-11**|**RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers**|Tianyuan Wu et.al.|[2612.05815](http://arxiv.org/abs/2612.05815)|
+|**2026-12-11**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
+|**2026-12-11**|**Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision**|Tianle Zhou et.al.|[2612.18060](http://arxiv.org/abs/2612.18060)|
+|**2026-12-11**|**KCert: A Verified Optimizing Compiler for GPU Kernels**|Aananth Venkatesh et.al.|[2612.18795](http://arxiv.org/abs/2612.18795)|
+|**2026-12-11**|**RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving**|Juntong Wu et.al.|[2612.18163](http://arxiv.org/abs/2612.18163)|
+|**2026-12-11**|**Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**|Shengming Yin et.al.|[2612.18943](http://arxiv.org/abs/2612.18943)|
 |**2026-12-10**|**RePrism: An Efficient LLM Serving System Exploiting Request Dependencies and Reuse Opportunities to Guide Scheduling and Caching**|Xijiang Shen et.al.|[2611.32545](http://arxiv.org/abs/2611.32545)|
 |**2026-12-10**|**Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation**|Sentao Miao et.al.|[2611.34584](http://arxiv.org/abs/2611.34584)|
 |**2026-12-10**|**PipeLilt: Reducing Bubbles in Pipeline-Parallel LLM Serving**|Youhe Jiang et.al.|[2611.36722](http://arxiv.org/abs/2611.36722)|
@@ -18,7 +24,10 @@ _Updated on 2026.12.13_
 |**2026-12-10**|**CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires**|Zhicong Sun et.al.|[2612.16773_(SC)](http://arxiv.org/abs/2612.16773)|
 |**2026-12-10**|**FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation**|Yifei Liu et.al.|[2612.16214](http://arxiv.org/abs/2612.16214)|
 |**2026-12-10**|**Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference**|Xinqing Li et.al.|[2612.16326](http://arxiv.org/abs/2612.16326)|
-|**2026-12-09**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
+|**2026-12-10**|**Premix: Towards Optimal Caching for Hybrid LLM Serving**|Yi Pan et.al.|[2612.17776](http://arxiv.org/abs/2612.17776)|
+|**2026-12-10**|**BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving**|Xiangchen Li et.al.|[2612.17590](http://arxiv.org/abs/2612.17590)|
+|**2026-12-10**|**Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking**|Prajwal Singhania et.al.|[2612.17570](http://arxiv.org/abs/2612.17570)|
+|**2026-12-10**|**EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations**|Hyesung Jeon et.al.|[2612.17597](http://arxiv.org/abs/2612.17597)|
 |**2026-12-09**|**UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
 |**2026-12-09**|**CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving**|Yanhang Shi et.al.|[2612.14381](http://arxiv.org/abs/2612.14381)|
 |**2026-12-09**|**Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse**|Karthik Namboori et.al.|[2612.14344](http://arxiv.org/abs/2612.14344)|
@@ -43,7 +52,6 @@ _Updated on 2026.12.13_
 |**2026-12-07**|**FlashMEM: Bridging Agent Memory and Efficient LLM Inference**|Huanming Shen et.al.|[2612.11982](http://arxiv.org/abs/2612.11982)|
 |**2026-12-07**|**A Verifiable Agentic Shuttling-Based Quantum Compiler for Reconfigurable Atom Arrays with Neutral-Atom MLIR**|Khushbo Qayyum et.al.|[2612.12096](http://arxiv.org/abs/2612.12096)|
 |**2026-12-06**|**A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model**|Ke Zhang et.al.|[2611.41820](http://arxiv.org/abs/2611.41820)|
-|**2026-12-06**|**RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers**|Tianyuan Wu et.al.|[2612.05815](http://arxiv.org/abs/2612.05815)|
 |**2026-12-06**|**MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving**|Weiqi Xu et.al.|[2612.09588](http://arxiv.org/abs/2612.09588)|
 |**2026-12-06**|**One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly**|Nilay Tiwari et.al.|[2612.09851_(NeurIPS)](http://arxiv.org/abs/2612.09851)|
 |**2026-12-05**|**Context-Aware Precision Scheduling for Small Language Models**|Mukund Athmaram et.al.|[2610.15640](http://arxiv.org/abs/2610.15640)|

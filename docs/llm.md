@@ -6,10 +6,12 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.13_
+_Updated on 2026.12.14_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-11**|**Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision**|Tianle Zhou et.al.|[2612.18060](http://arxiv.org/abs/2612.18060)|
+|**2026-12-11**|**Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs**|Berenger Bramas et.al.|[2612.18616](http://arxiv.org/abs/2612.18616)|
 |**2026-12-10**|**Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation**|Sentao Miao et.al.|[2611.34584](http://arxiv.org/abs/2611.34584)|
 |**2026-12-10**|**MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking**|Boou Jiang et.al.|[2612.16618](http://arxiv.org/abs/2612.16618)|
 |**2026-12-10**|**Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks**|Zeshen Li et.al.|[2612.16402](http://arxiv.org/abs/2612.16402)|
@@ -18,6 +20,8 @@ _Updated on 2026.12.13_
 |**2026-12-10**|**Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving**|Chaofan Ling et.al.|[2612.16206](http://arxiv.org/abs/2612.16206)|
 |**2026-12-10**|**BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving**|Qijing Li et.al.|[2612.16196](http://arxiv.org/abs/2612.16196)|
 |**2026-12-10**|**RePrism: An Efficient LLM Serving System Exploiting Request Dependencies and Reuse Opportunities to Guide Scheduling and Caching**|Xijiang Shen et.al.|[2611.32545](http://arxiv.org/abs/2611.32545)|
+|**2026-12-10**|**Premix: Towards Optimal Caching for Hybrid LLM Serving**|Yi Pan et.al.|[2612.17776](http://arxiv.org/abs/2612.17776)|
+|**2026-12-10**|**BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving**|Xiangchen Li et.al.|[2612.17590](http://arxiv.org/abs/2612.17590)|
 |**2026-12-09**|**XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**|Donghua Jiang et.al.|[2612.05921](http://arxiv.org/abs/2612.05921)|
 |**2026-12-09**|**UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
 |**2026-12-09**|**KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs**|Zhuoran Li et.al.|[2612.15049](http://arxiv.org/abs/2612.15049)|
