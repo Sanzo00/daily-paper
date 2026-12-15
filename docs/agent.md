@@ -6,16 +6,30 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.14_
+_Updated on 2026.12.15_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-14**|**UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
+|**2026-12-14**|**When to Remember: Working-Set Scheduling for Agentic RL Rollouts**|Tianqi Xu et.al.|[2612.22039](http://arxiv.org/abs/2612.22039)|
+|**2026-12-14**|**Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory**|Kuai Yu et.al.|[2612.21580_(AAAI)](http://arxiv.org/abs/2612.21580)|
+|**2026-12-14**|**LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems**|Mohammed Kamran Syed et.al.|[2612.21308](http://arxiv.org/abs/2612.21308)|
+|**2026-12-14**|**QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems**|Mohammed Kamran Syed et.al.|[2612.21296](http://arxiv.org/abs/2612.21296)|
+|**2026-12-14**|**Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities**|Xialin He et.al.|[2612.22832_(ATC)](http://arxiv.org/abs/2612.22832)|
+|**2026-12-14**|**What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination**|Yinghao Li et.al.|[2612.21786_(AAAI)](http://arxiv.org/abs/2612.21786)|
+|**2026-12-14**|**BubbleTune: Moving Agent Experience into Weights with Spare Serving Capacity**|Jianshu She et.al.|[2612.21547](http://arxiv.org/abs/2612.21547)|
+|**2026-12-14**|**Eidolon: Accelerating OS Agent Serving with Speculative Action Execution**|Zerui Wang et.al.|[2612.21689](http://arxiv.org/abs/2612.21689)|
+|**2026-12-13**|**Interlace: Reclaiming Host KV Cache for LLM Agent Workflows**|Hailiang Zhao et.al.|[2612.20381](http://arxiv.org/abs/2612.20381)|
+|**2026-12-13**|**Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation**|Ziyu Cheng et.al.|[2612.20946_(AAAI)](http://arxiv.org/abs/2612.20946)|
+|**2026-12-12**|**SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling**|Jiahao Wang et.al.|[2607.08565](http://arxiv.org/abs/2607.08565)|
+|**2026-12-12**|**SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs**|Tianao Li et.al.|[2612.19820](http://arxiv.org/abs/2612.19820)|
 |**2026-12-11**|**RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers**|Tianyuan Wu et.al.|[2612.05815](http://arxiv.org/abs/2612.05815)|
 |**2026-12-11**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
 |**2026-12-11**|**Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision**|Tianle Zhou et.al.|[2612.18060](http://arxiv.org/abs/2612.18060)|
 |**2026-12-11**|**KCert: A Verified Optimizing Compiler for GPU Kernels**|Aananth Venkatesh et.al.|[2612.18795](http://arxiv.org/abs/2612.18795)|
 |**2026-12-11**|**RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving**|Juntong Wu et.al.|[2612.18163](http://arxiv.org/abs/2612.18163)|
 |**2026-12-11**|**Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**|Shengming Yin et.al.|[2612.18943](http://arxiv.org/abs/2612.18943)|
+|**2026-12-11**|**Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness**|Ruoling Qi et.al.|[2612.19499](http://arxiv.org/abs/2612.19499)|
 |**2026-12-10**|**RePrism: An Efficient LLM Serving System Exploiting Request Dependencies and Reuse Opportunities to Guide Scheduling and Caching**|Xijiang Shen et.al.|[2611.32545](http://arxiv.org/abs/2611.32545)|
 |**2026-12-10**|**Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation**|Sentao Miao et.al.|[2611.34584](http://arxiv.org/abs/2611.34584)|
 |**2026-12-10**|**PipeLilt: Reducing Bubbles in Pipeline-Parallel LLM Serving**|Youhe Jiang et.al.|[2611.36722](http://arxiv.org/abs/2611.36722)|
@@ -28,7 +42,6 @@ _Updated on 2026.12.14_
 |**2026-12-10**|**BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving**|Xiangchen Li et.al.|[2612.17590](http://arxiv.org/abs/2612.17590)|
 |**2026-12-10**|**Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking**|Prajwal Singhania et.al.|[2612.17570](http://arxiv.org/abs/2612.17570)|
 |**2026-12-10**|**EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations**|Hyesung Jeon et.al.|[2612.17597](http://arxiv.org/abs/2612.17597)|
-|**2026-12-09**|**UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
 |**2026-12-09**|**CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving**|Yanhang Shi et.al.|[2612.14381](http://arxiv.org/abs/2612.14381)|
 |**2026-12-09**|**Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse**|Karthik Namboori et.al.|[2612.14344](http://arxiv.org/abs/2612.14344)|
 |**2026-12-09**|**Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope**|Minghao Gan et.al.|[2612.14202](http://arxiv.org/abs/2612.14202)|
@@ -350,7 +363,6 @@ _Updated on 2026.12.14_
 |**2026-09-14**|**A Voice-Interactive Multi-Agent System for Smart Operating Rooms: Architecture Design and Key Technologies**|Tianxiang Zhou et.al.|[2609.11231_(SC)](http://arxiv.org/abs/2609.11231)|
 |**2026-09-14**|**AgentKV: Phase-Aware KV Eviction for Agentic LLMs**|Taowen Tony Liu et.al.|[2609.14872](http://arxiv.org/abs/2609.14872)|
 |**2026-09-14**|**Uncertainty-Aware Resource Orchestration for Agentic AI Systems**|Masoud Shokrnezhad et.al.|[2611.05392](http://arxiv.org/abs/2611.05392)|
-|**2026-09-13**|**SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling**|Jiahao Wang et.al.|[2607.08565](http://arxiv.org/abs/2607.08565)|
 |**2026-09-12**|**LLM-Enhanced Multi-Agent Reinforcement Learning for Unified Electric Vehicles-Charging Station-Grid Optimization in Public Charging Systems**|Yang Zhang et.al.|[2609.13805](http://arxiv.org/abs/2609.13805)|
 |**2026-09-12**|**SiliconBench: Speed, Memory, and Fidelity for LLM Serving on Unified-Memory Desktops**|Ranran Haoran Zhang et.al.|[2609.19169_(CHI)](http://arxiv.org/abs/2609.19169)|
 |**2026-09-10**|**MAPLE: Memory-Augmented Planning with Language and Evolution**|Kesheng Chen et.al.|[2609.11636](http://arxiv.org/abs/2609.11636)|

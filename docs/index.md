@@ -6,10 +6,11 @@ nav_order: 1
 
 # RAG Papers
 
-_Updated on 2026.12.14_
+_Updated on 2026.12.15_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-13**|**Policy-Gated Verifiable Inference for GraphRAG**|AmirAli Hosseini Abrishami et.al.|[2612.20492](http://arxiv.org/abs/2612.20492)|
 |**2026-12-09**|**Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope**|Minghao Gan et.al.|[2612.14202](http://arxiv.org/abs/2612.14202)|
 |**2026-12-09**|**GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding**|Jie Wang et.al.|[2612.14382](http://arxiv.org/abs/2612.14382)|
 |**2026-12-09**|**BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection**|Xinlong Xu et.al.|[2612.14246_(AAAI)](http://arxiv.org/abs/2612.14246)|
