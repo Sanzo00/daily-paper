@@ -6,10 +6,11 @@ nav_order: 1
 
 # RAG Papers
 
-_Updated on 2026.12.15_
+_Updated on 2026.12.16_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-14**|**Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning**|Qunhui Zhang et.al.|[2612.05414_(CHES)](http://arxiv.org/abs/2612.05414)|
 |**2026-12-13**|**Policy-Gated Verifiable Inference for GraphRAG**|AmirAli Hosseini Abrishami et.al.|[2612.20492](http://arxiv.org/abs/2612.20492)|
 |**2026-12-09**|**Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope**|Minghao Gan et.al.|[2612.14202](http://arxiv.org/abs/2612.14202)|
 |**2026-12-09**|**GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding**|Jie Wang et.al.|[2612.14382](http://arxiv.org/abs/2612.14382)|
@@ -18,7 +19,6 @@ _Updated on 2026.12.15_
 |**2026-12-07**|**FlashMEM: Bridging Agent Memory and Efficient LLM Inference**|Huanming Shen et.al.|[2612.11982](http://arxiv.org/abs/2612.11982)|
 |**2026-12-04**|**Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking**|Jeewoo Yoon et.al.|[2612.06892_(AAAI)](http://arxiv.org/abs/2612.06892)|
 |**2026-12-03**|**PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium**|Zhangming Niu et.al.|[2612.05509](http://arxiv.org/abs/2612.05509)|
-|**2026-12-03**|**Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning**|Qunhui Zhang et.al.|[2612.05414_(SC)](http://arxiv.org/abs/2612.05414)|
 |**2026-12-01**|**CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling**|Yanting Chen et.al.|[2612.01288](http://arxiv.org/abs/2612.01288)|
 |**2026-12-01**|**Towards LLM-KG Symbiosis for Reducing Factual Hallucinations**|Tommaso Dolci et.al.|[2612.01543_(EDBT)](http://arxiv.org/abs/2612.01543)|
 |**2026-12-01**|**Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models**|Haowen Wan et.al.|[2612.01614](http://arxiv.org/abs/2612.01614)|

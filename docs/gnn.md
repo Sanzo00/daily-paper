@@ -6,10 +6,11 @@ nav_order: 3
 
 # GNN Papers
 
-_Updated on 2026.12.15_
+_Updated on 2026.12.16_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-15**|**Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO**|Mohammad Zangooei et.al.|[2602.17954](http://arxiv.org/abs/2602.17954)|
 |**2026-12-10**|**DAM: Accelerating Out-of-Core GNN Training by Co-Optimizing Feature Access Shaping and NVMe Command Formation**|Gongqingjian Jiang et.al.|[2612.16987](http://arxiv.org/abs/2612.16987)|
 |**2026-12-09**|**GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer**|Minwei Zhao et.al.|[2612.13178_(AAAI)](http://arxiv.org/abs/2612.13178)|
 |**2026-12-09**|**Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors**|Arthur Michon et.al.|[2612.14718](http://arxiv.org/abs/2612.14718)|
@@ -63,7 +64,6 @@ _Updated on 2026.12.15_
 |**2026-03-03**|**AlphaFree: Recommendation Free from Users, IDs, and GNNs**|Minseo Jeon et.al.|[2603.02653_(WWW)](http://arxiv.org/abs/2603.02653)|
 |**2026-03-02**|**A Cascaded Graph Neural Network for Joint Root Cause Localization and Analysis in Edge Computing Environments**|Duneesha Fernando et.al.|[2603.01447](http://arxiv.org/abs/2603.01447)|
 |**2026-02-24**|**Federated Multi Agent Deep Learning and Neural Networks for Advanced Distributed Sensing in Wireless Networks**|Nadine Muller et.al.|[2603.16881](http://arxiv.org/abs/2603.16881)|
-|**2026-02-20**|**Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO**|Mohammad Zangooei et.al.|[2602.17954_(ISS)](http://arxiv.org/abs/2602.17954)|
 |**2026-02-18**|**ASSENT: Learning-Based Association Optimization for Distributed Cell-Free ISAC**|Mehdi Zafari et.al.|[2511.09992_(ICC)](http://arxiv.org/abs/2511.09992)|
 |**2026-02-16**|**Grappa: Gradient-Only Communication for Scalable Graph Neural Network Training**|Chongyang Xu et.al.|[2602.01872](http://arxiv.org/abs/2602.01872)|
 |**2026-01-24**|**Network-Optimised Spiking Neural Network for Event-Driven Networking**|Muhammad Bilal et.al.|[2509.23516](http://arxiv.org/abs/2509.23516)|

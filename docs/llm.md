@@ -6,10 +6,17 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.15_
+_Updated on 2026.12.16_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-15**|**Just Let Linear States Forget the Distant Past: Prefix Caching via Suffix Replay for Hybrid LLMs**|Yirui Liu et.al.|[2609.33477](http://arxiv.org/abs/2609.33477)|
+|**2026-12-15**|**Rethinking KV Cache Eviction for Agentic LLM Serving**|Jiakun Fan et.al.|[2611.00391](http://arxiv.org/abs/2611.00391)|
+|**2026-12-15**|**Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill**|Hannah Atmer et.al.|[2612.24686](http://arxiv.org/abs/2612.24686)|
+|**2026-12-15**|**DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems**|Seokjin Hwang et.al.|[2612.23651](http://arxiv.org/abs/2612.23651)|
+|**2026-12-15**|**CoKV: Accelerating Multi-Agent Serving with KV Page Ownership**|Zezhou Wang et.al.|[2612.23532](http://arxiv.org/abs/2612.23532)|
+|**2026-12-15**|**EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents**|Hyesung Jeon et.al.|[2612.17597](http://arxiv.org/abs/2612.17597)|
+|**2026-12-15**|**Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory**|Yingming Mao et.al.|[2612.24831](http://arxiv.org/abs/2612.24831)|
 |**2026-12-14**|**PARTREP: Learning What to Repeat for Decoder-only LLMs**|Andikawati P Widjaja et.al.|[2607.01792](http://arxiv.org/abs/2607.01792)|
 |**2026-12-14**|**UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
 |**2026-12-14**|**DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving**|Hongyu Su et.al.|[2612.22714_(AAAI)](http://arxiv.org/abs/2612.22714)|
@@ -19,6 +26,7 @@ _Updated on 2026.12.15_
 |**2026-12-14**|**Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits**|Berenger Bramas et.al.|[2612.21735](http://arxiv.org/abs/2612.21735)|
 |**2026-12-14**|**Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory**|Kuai Yu et.al.|[2612.21580_(AAAI)](http://arxiv.org/abs/2612.21580)|
 |**2026-12-14**|**When to Remember: Working-Set Scheduling for Agentic RL Rollouts**|Tianqi Xu et.al.|[2612.22039](http://arxiv.org/abs/2612.22039)|
+|**2026-12-14**|**SoloSpec: Turning Any LLM into Its Own Diffusion Drafter**|Pavlo Molchanov et.al.|[2612.23239](http://arxiv.org/abs/2612.23239)|
 |**2026-12-13**|**KVCC: Compiling KV Cache Optimizations into Production Inference Engines**|Yuyang Huang et.al.|[2612.16243](http://arxiv.org/abs/2612.16243)|
 |**2026-12-13**|**LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity**|Sukmin Cho et.al.|[2612.20507](http://arxiv.org/abs/2612.20507)|
 |**2026-12-13**|**KVStripe: Load-Balanced Execution of Decode Attention in LLM Serving**|Hailiang Zhao et.al.|[2612.20395](http://arxiv.org/abs/2612.20395)|
@@ -226,7 +234,6 @@ _Updated on 2026.12.15_
 |**2026-10-31**|**Elastic Precision: Software-Hardware Co-Design of a Mixed-Precision Architecture for Long-Context LLM Inference**|Boyang Chen et.al.|[2611.00915](http://arxiv.org/abs/2611.00915)|
 |**2026-10-31**|**Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention**|Haozhan Tang et.al.|[2611.01022](http://arxiv.org/abs/2611.01022)|
 |**2026-10-30**|**HiState: Hierarchical Prefix Cache Management for Hybrid LLM Serving in Agentic Workloads**|Zaifeng Pan et.al.|[2610.41508](http://arxiv.org/abs/2610.41508)|
-|**2026-10-30**|**Rethinking KV Cache Eviction for Agentic LLM Serving**|Jiakun Fan et.al.|[2611.00391](http://arxiv.org/abs/2611.00391)|
 |**2026-10-29**|**Shared Context, Separate Engines: Stateful Streaming Inference for Multimodal LLMs on Edge SoCs**|Yilong Li et.al.|[2610.35309](http://arxiv.org/abs/2610.35309)|
 |**2026-10-28**|**Budget-Aware Compression Pipeline for Single-GPU LLM Inference: Methods, Trade-offs, and Coupling Effects**|Hongyu Yu et.al.|[2608.30076_(EMNLP)](http://arxiv.org/abs/2608.30076)|
 |**2026-10-28**|**Context Compaction for World Models**|Hayder Tirmazi et.al.|[2610.38980](http://arxiv.org/abs/2610.38980)|
@@ -308,6 +315,7 @@ _Updated on 2026.12.15_
 |**2026-10-05**|**Refusal-Gated Decoding: Preserving Refusal Behavior Under High-Temperature Sampling**|Phillip Howard et.al.|[2607.20791](http://arxiv.org/abs/2607.20791)|
 |**2026-10-04**|**Adaptive KV Cache Reuse for Fast Long-Context LLM Serving**|Fei li et.al.|[2605.24022_(CHI)](http://arxiv.org/abs/2605.24022)|
 |**2026-10-04**|**Sliding-window beats linear attention**|Alexia Jolicoeur-Martineau et.al.|[2608.28444](http://arxiv.org/abs/2608.28444)|
+|**2026-10-04**|**Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving**|Hemanth HM et.al.|[2612.22988](http://arxiv.org/abs/2612.22988)|
 |**2026-10-03**|**KV Cache Translation across Heterogeneous Large Language Models**|Jin-woo Lee et.al.|[2607.28979](http://arxiv.org/abs/2607.28979)|
 |**2026-10-03**|**InferOpt: Constrained Multi-Objective Search for LLM Inference Configurations**|Qi Chen et.al.|[2610.04473](http://arxiv.org/abs/2610.04473)|
 |**2026-10-02**|**RR-Evict: Fine-Grained Prefix Cache Eviction beyond LRU for Agentic LLM Serving**|Zaifeng Pan et.al.|[2609.32278](http://arxiv.org/abs/2609.32278)|
@@ -346,7 +354,6 @@ _Updated on 2026.12.15_
 |**2026-09-27**|**KVShareArena: KV-Cache Reuse Across Contexts and Model Checkpoints**|Xi Shi et.al.|[2609.10266](http://arxiv.org/abs/2609.10266)|
 |**2026-09-27**|**EfficientAgent: What Makes KV Cache Offloading Work for Concurrent Agents?**|Kunming Shao et.al.|[2609.33762](http://arxiv.org/abs/2609.33762)|
 |**2026-09-27**|**Does Execution Require Target KV Fidelity? A Mixed-Fidelity KV Runtime for LLM Serving**|Jiantong Jiang et.al.|[2609.33536](http://arxiv.org/abs/2609.33536)|
-|**2026-09-27**|**Just Let Linear States Forget the Distant Past: Prefix Caching via Suffix Replay for Hybrid LLMs**|Yirui Liu et.al.|[2609.33477](http://arxiv.org/abs/2609.33477)|
 |**2026-09-27**|**Resource-Efficient Speculative Decoding for Long-Context LLM Serving**|Fei Li et.al.|[2609.33184](http://arxiv.org/abs/2609.33184)|
 |**2026-09-27**|**Splitting Prompt Prefill from Response Replay for Context-Parallel Long-Context LLM Post-Training**|Yubing Bao et.al.|[2609.33133](http://arxiv.org/abs/2609.33133)|
 |**2026-09-26**|**Tessera: Demand-Driven KV Cache Management for Retrieval-Augmented LLM Serving**|Fei Fang et.al.|[2609.32999](http://arxiv.org/abs/2609.32999)|

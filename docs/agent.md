@@ -6,10 +6,18 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.15_
+_Updated on 2026.12.16_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-15**|**SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling**|Jiahao Wang et.al.|[2607.08565](http://arxiv.org/abs/2607.08565)|
+|**2026-12-15**|**Rethinking KV Cache Eviction for Agentic LLM Serving**|Jiakun Fan et.al.|[2611.00391](http://arxiv.org/abs/2611.00391)|
+|**2026-12-15**|**EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents**|Hyesung Jeon et.al.|[2612.17597](http://arxiv.org/abs/2612.17597)|
+|**2026-12-15**|**Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory**|Yingming Mao et.al.|[2612.24831](http://arxiv.org/abs/2612.24831)|
+|**2026-12-15**|**Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes**|Rishi Ravikumar et.al.|[2612.24258](http://arxiv.org/abs/2612.24258)|
+|**2026-12-15**|**CoKV: Accelerating Multi-Agent Serving with KV Page Ownership**|Zezhou Wang et.al.|[2612.23532](http://arxiv.org/abs/2612.23532)|
+|**2026-12-15**|**Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift**|Shivraj S. Bhatti et.al.|[2612.23805](http://arxiv.org/abs/2612.23805)|
+|**2026-12-15**|**Expert-driven generation of synthetic longitudinal disease cohort data with agentic large language models**|Nadine Binder et.al.|[2612.23491](http://arxiv.org/abs/2612.23491)|
 |**2026-12-14**|**UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
 |**2026-12-14**|**When to Remember: Working-Set Scheduling for Agentic RL Rollouts**|Tianqi Xu et.al.|[2612.22039](http://arxiv.org/abs/2612.22039)|
 |**2026-12-14**|**Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory**|Kuai Yu et.al.|[2612.21580_(AAAI)](http://arxiv.org/abs/2612.21580)|
@@ -19,9 +27,10 @@ _Updated on 2026.12.15_
 |**2026-12-14**|**What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination**|Yinghao Li et.al.|[2612.21786_(AAAI)](http://arxiv.org/abs/2612.21786)|
 |**2026-12-14**|**BubbleTune: Moving Agent Experience into Weights with Spare Serving Capacity**|Jianshu She et.al.|[2612.21547](http://arxiv.org/abs/2612.21547)|
 |**2026-12-14**|**Eidolon: Accelerating OS Agent Serving with Speculative Action Execution**|Zerui Wang et.al.|[2612.21689](http://arxiv.org/abs/2612.21689)|
+|**2026-12-14**|**SIEVE: Scalable Interpretability & EValuation Engine**|Jonathan F. Jao et.al.|[2612.24307](http://arxiv.org/abs/2612.24307)|
+|**2026-12-14**|**PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning**|Hongyu Wang et.al.|[2612.23090](http://arxiv.org/abs/2612.23090)|
 |**2026-12-13**|**Interlace: Reclaiming Host KV Cache for LLM Agent Workflows**|Hailiang Zhao et.al.|[2612.20381](http://arxiv.org/abs/2612.20381)|
 |**2026-12-13**|**Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation**|Ziyu Cheng et.al.|[2612.20946_(AAAI)](http://arxiv.org/abs/2612.20946)|
-|**2026-12-12**|**SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling**|Jiahao Wang et.al.|[2607.08565](http://arxiv.org/abs/2607.08565)|
 |**2026-12-12**|**SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs**|Tianao Li et.al.|[2612.19820](http://arxiv.org/abs/2612.19820)|
 |**2026-12-11**|**RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers**|Tianyuan Wu et.al.|[2612.05815](http://arxiv.org/abs/2612.05815)|
 |**2026-12-11**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
@@ -41,7 +50,6 @@ _Updated on 2026.12.15_
 |**2026-12-10**|**Premix: Towards Optimal Caching for Hybrid LLM Serving**|Yi Pan et.al.|[2612.17776](http://arxiv.org/abs/2612.17776)|
 |**2026-12-10**|**BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving**|Xiangchen Li et.al.|[2612.17590](http://arxiv.org/abs/2612.17590)|
 |**2026-12-10**|**Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking**|Prajwal Singhania et.al.|[2612.17570](http://arxiv.org/abs/2612.17570)|
-|**2026-12-10**|**EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations**|Hyesung Jeon et.al.|[2612.17597](http://arxiv.org/abs/2612.17597)|
 |**2026-12-09**|**CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving**|Yanhang Shi et.al.|[2612.14381](http://arxiv.org/abs/2612.14381)|
 |**2026-12-09**|**Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse**|Karthik Namboori et.al.|[2612.14344](http://arxiv.org/abs/2612.14344)|
 |**2026-12-09**|**Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope**|Minghao Gan et.al.|[2612.14202](http://arxiv.org/abs/2612.14202)|
@@ -220,7 +228,6 @@ _Updated on 2026.12.15_
 |**2026-11-01**|**Serving Agentic Robot Fleets: Workload Characterization, KV-Cache Thrashing, and Admission Control**|Sida He et.al.|[2611.01404](http://arxiv.org/abs/2611.01404)|
 |**2026-10-31**|**Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention**|Haozhan Tang et.al.|[2611.01022](http://arxiv.org/abs/2611.01022)|
 |**2026-10-30**|**HiState: Hierarchical Prefix Cache Management for Hybrid LLM Serving in Agentic Workloads**|Zaifeng Pan et.al.|[2610.41508](http://arxiv.org/abs/2610.41508)|
-|**2026-10-30**|**Rethinking KV Cache Eviction for Agentic LLM Serving**|Jiakun Fan et.al.|[2611.00391](http://arxiv.org/abs/2611.00391)|
 |**2026-10-28**|**Context Compaction for World Models**|Hayder Tirmazi et.al.|[2610.38980](http://arxiv.org/abs/2610.38980)|
 |**2026-10-27**|**TAO: Tool-Aware Joint Scheduling for LLM-Based Agentic Serving**|Shuhuai Li et.al.|[2610.37230](http://arxiv.org/abs/2610.37230)|
 |**2026-10-27**|**Blindfold: Keeping the Audit Coin Secret from LLM Agents**|Wei Zhu et.al.|[2610.37055](http://arxiv.org/abs/2610.37055)|
