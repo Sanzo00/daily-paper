@@ -66,6 +66,7 @@ _Updated on 2026.12.17_
 |**2026-10-22**|**Automated Enrichment Analysis with GraphRAG: Efficient Multi-Database ORA Extraction and Biological Interpretation**|Guangcan Li et.al.|[2610.30710_(BIBM)](http://arxiv.org/abs/2610.30710)|
 |**2026-10-21**|**Graph Topology Meets Energy-Driven Pathfinding: Preserving Contextual Consistency in Retrieval-Augmented Generation**|Yufeng Li et.al.|[2610.29933_(EMNLP)](http://arxiv.org/abs/2610.29933)|
 |**2026-10-21**|**SD-Cache: Learnable Memory Consolidation with State-Guided Dynamic Caching**|Yuanhong Chen et.al.|[2611.31265](http://arxiv.org/abs/2611.31265)|
+|**2026-10-21**|**MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG**|Yuan Ren et.al.|[2612.25238_(ICMR)](http://arxiv.org/abs/2612.25238)|
 |**2026-10-19**|**StrucChunk: Structure-Aware Retrieval for Legal Document RAG**|Surya Deep Singh et.al.|[2610.26313](http://arxiv.org/abs/2610.26313)|
 |**2026-10-16**|**RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees**|Meghanadh Pulivarthi et.al.|[2610.11370](http://arxiv.org/abs/2610.11370)|
 |**2026-10-16**|**Stealthy Poisoning Attacks via Reused KV Cache of Reasoning**|L. Zhu et.al.|[2610.22873](http://arxiv.org/abs/2610.22873)|

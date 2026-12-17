@@ -12,6 +12,8 @@ _Updated on 2026.12.17_
 |:-------------|:------|:--------|:----|
 |**2026-12-16**|**CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**|Hao Yin et.al.|[2612.26616](http://arxiv.org/abs/2612.26616)|
 |**2026-12-16**|**EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving**|Zuxi Chen et.al.|[2612.26085](http://arxiv.org/abs/2612.26085)|
+|**2026-12-16**|**Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving**|Yunlong Lyu et.al.|[2612.26615](http://arxiv.org/abs/2612.26615)|
+|**2026-12-16**|**RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution**|Yaoqi Chen et.al.|[2612.25912](http://arxiv.org/abs/2612.25912)|
 |**2026-12-15**|**Just Let Linear States Forget the Distant Past: Prefix Caching via Suffix Replay for Hybrid LLMs**|Yirui Liu et.al.|[2609.33477](http://arxiv.org/abs/2609.33477)|
 |**2026-12-15**|**Rethinking KV Cache Eviction for Agentic LLM Serving**|Jiakun Fan et.al.|[2611.00391](http://arxiv.org/abs/2611.00391)|
 |**2026-12-15**|**Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill**|Hannah Atmer et.al.|[2612.24686](http://arxiv.org/abs/2612.24686)|
