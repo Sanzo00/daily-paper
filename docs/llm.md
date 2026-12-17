@@ -6,10 +6,12 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.16_
+_Updated on 2026.12.17_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-16**|**CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**|Hao Yin et.al.|[2612.26616](http://arxiv.org/abs/2612.26616)|
+|**2026-12-16**|**EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving**|Zuxi Chen et.al.|[2612.26085](http://arxiv.org/abs/2612.26085)|
 |**2026-12-15**|**Just Let Linear States Forget the Distant Past: Prefix Caching via Suffix Replay for Hybrid LLMs**|Yirui Liu et.al.|[2609.33477](http://arxiv.org/abs/2609.33477)|
 |**2026-12-15**|**Rethinking KV Cache Eviction for Agentic LLM Serving**|Jiakun Fan et.al.|[2611.00391](http://arxiv.org/abs/2611.00391)|
 |**2026-12-15**|**Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill**|Hannah Atmer et.al.|[2612.24686](http://arxiv.org/abs/2612.24686)|
@@ -17,6 +19,7 @@ _Updated on 2026.12.16_
 |**2026-12-15**|**CoKV: Accelerating Multi-Agent Serving with KV Page Ownership**|Zezhou Wang et.al.|[2612.23532](http://arxiv.org/abs/2612.23532)|
 |**2026-12-15**|**EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents**|Hyesung Jeon et.al.|[2612.17597](http://arxiv.org/abs/2612.17597)|
 |**2026-12-15**|**Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory**|Yingming Mao et.al.|[2612.24831](http://arxiv.org/abs/2612.24831)|
+|**2026-12-15**|**SafeServe: Securing LLM Agents via Introspective Serving**|Yibo Zhao et.al.|[2612.25579](http://arxiv.org/abs/2612.25579)|
 |**2026-12-14**|**PARTREP: Learning What to Repeat for Decoder-only LLMs**|Andikawati P Widjaja et.al.|[2607.01792](http://arxiv.org/abs/2607.01792)|
 |**2026-12-14**|**UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
 |**2026-12-14**|**DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving**|Hongyu Su et.al.|[2612.22714_(AAAI)](http://arxiv.org/abs/2612.22714)|

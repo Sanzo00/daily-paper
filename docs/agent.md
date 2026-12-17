@@ -6,10 +6,11 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.16_
+_Updated on 2026.12.17_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-16**|**Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation**|Ziyu Cheng et.al.|[2612.20946_(AAAI)](http://arxiv.org/abs/2612.20946)|
 |**2026-12-15**|**SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling**|Jiahao Wang et.al.|[2607.08565](http://arxiv.org/abs/2607.08565)|
 |**2026-12-15**|**Rethinking KV Cache Eviction for Agentic LLM Serving**|Jiakun Fan et.al.|[2611.00391](http://arxiv.org/abs/2611.00391)|
 |**2026-12-15**|**EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents**|Hyesung Jeon et.al.|[2612.17597](http://arxiv.org/abs/2612.17597)|
@@ -18,6 +19,7 @@ _Updated on 2026.12.16_
 |**2026-12-15**|**CoKV: Accelerating Multi-Agent Serving with KV Page Ownership**|Zezhou Wang et.al.|[2612.23532](http://arxiv.org/abs/2612.23532)|
 |**2026-12-15**|**Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift**|Shivraj S. Bhatti et.al.|[2612.23805](http://arxiv.org/abs/2612.23805)|
 |**2026-12-15**|**Expert-driven generation of synthetic longitudinal disease cohort data with agentic large language models**|Nadine Binder et.al.|[2612.23491](http://arxiv.org/abs/2612.23491)|
+|**2026-12-15**|**SafeServe: Securing LLM Agents via Introspective Serving**|Yibo Zhao et.al.|[2612.25579](http://arxiv.org/abs/2612.25579)|
 |**2026-12-14**|**UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**|Jiazhi Mi et.al.|[2612.15197](http://arxiv.org/abs/2612.15197)|
 |**2026-12-14**|**When to Remember: Working-Set Scheduling for Agentic RL Rollouts**|Tianqi Xu et.al.|[2612.22039](http://arxiv.org/abs/2612.22039)|
 |**2026-12-14**|**Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory**|Kuai Yu et.al.|[2612.21580_(AAAI)](http://arxiv.org/abs/2612.21580)|
@@ -30,7 +32,6 @@ _Updated on 2026.12.16_
 |**2026-12-14**|**SIEVE: Scalable Interpretability & EValuation Engine**|Jonathan F. Jao et.al.|[2612.24307](http://arxiv.org/abs/2612.24307)|
 |**2026-12-14**|**PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning**|Hongyu Wang et.al.|[2612.23090](http://arxiv.org/abs/2612.23090)|
 |**2026-12-13**|**Interlace: Reclaiming Host KV Cache for LLM Agent Workflows**|Hailiang Zhao et.al.|[2612.20381](http://arxiv.org/abs/2612.20381)|
-|**2026-12-13**|**Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation**|Ziyu Cheng et.al.|[2612.20946_(AAAI)](http://arxiv.org/abs/2612.20946)|
 |**2026-12-12**|**SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs**|Tianao Li et.al.|[2612.19820](http://arxiv.org/abs/2612.19820)|
 |**2026-12-11**|**RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers**|Tianyuan Wu et.al.|[2612.05815](http://arxiv.org/abs/2612.05815)|
 |**2026-12-11**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
