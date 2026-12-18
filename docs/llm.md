@@ -6,14 +6,23 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.17_
+_Updated on 2026.12.18_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
-|**2026-12-16**|**CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**|Hao Yin et.al.|[2612.26616](http://arxiv.org/abs/2612.26616)|
+|**2026-12-17**|**Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention**|Haozhan Tang et.al.|[2611.01022](http://arxiv.org/abs/2611.01022)|
+|**2026-12-17**|**Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness**|Ruoling Qi et.al.|[2612.19499](http://arxiv.org/abs/2612.19499)|
+|**2026-12-17**|**CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**|Hao Yin et.al.|[2612.26616_(DIS)](http://arxiv.org/abs/2612.26616)|
+|**2026-12-17**|**SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads**|Zhenyu Zhang et.al.|[2612.28884](http://arxiv.org/abs/2612.28884)|
+|**2026-12-17**|**ToolKV: Turning Tool Waits into Scheduling Opportunities for Programmatic Tool-Calling Agents**|Haojie Lei et.al.|[2612.27994](http://arxiv.org/abs/2612.27994)|
+|**2026-12-17**|**FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration**|Ziming Dai et.al.|[2612.28330](http://arxiv.org/abs/2612.28330)|
+|**2026-12-17**|**Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs**|Byeongho Yu et.al.|[2612.27979](http://arxiv.org/abs/2612.27979)|
 |**2026-12-16**|**EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving**|Zuxi Chen et.al.|[2612.26085](http://arxiv.org/abs/2612.26085)|
 |**2026-12-16**|**Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving**|Yunlong Lyu et.al.|[2612.26615](http://arxiv.org/abs/2612.26615)|
 |**2026-12-16**|**RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution**|Yaoqi Chen et.al.|[2612.25912](http://arxiv.org/abs/2612.25912)|
+|**2026-12-16**|**Characterizing Communication in Distributed Large Language Model Inference**|Jason Miller et.al.|[2612.27520](http://arxiv.org/abs/2612.27520)|
+|**2026-12-16**|**Model Compression and Inference Acceleration for Large Language Models: A Survey**|Weizhong Huang et.al.|[2612.27335](http://arxiv.org/abs/2612.27335)|
+|**2026-12-16**|**Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models**|Jie Cai et.al.|[2612.27517](http://arxiv.org/abs/2612.27517)|
 |**2026-12-15**|**Just Let Linear States Forget the Distant Past: Prefix Caching via Suffix Replay for Hybrid LLMs**|Yirui Liu et.al.|[2609.33477](http://arxiv.org/abs/2609.33477)|
 |**2026-12-15**|**Rethinking KV Cache Eviction for Agentic LLM Serving**|Jiakun Fan et.al.|[2611.00391](http://arxiv.org/abs/2611.00391)|
 |**2026-12-15**|**Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill**|Hannah Atmer et.al.|[2612.24686](http://arxiv.org/abs/2612.24686)|
@@ -42,7 +51,6 @@ _Updated on 2026.12.17_
 |**2026-12-12**|**Let the Request Read the Memory: Affordable Joint Computation for Implicit Memory Retrieval**|Zitong Shi et.al.|[2612.20088](http://arxiv.org/abs/2612.20088)|
 |**2026-12-11**|**Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision**|Tianle Zhou et.al.|[2612.18060](http://arxiv.org/abs/2612.18060)|
 |**2026-12-11**|**Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs**|Berenger Bramas et.al.|[2612.18616](http://arxiv.org/abs/2612.18616)|
-|**2026-12-11**|**Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness**|Ruoling Qi et.al.|[2612.19499](http://arxiv.org/abs/2612.19499)|
 |**2026-12-10**|**Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation**|Sentao Miao et.al.|[2611.34584](http://arxiv.org/abs/2611.34584)|
 |**2026-12-10**|**MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking**|Boou Jiang et.al.|[2612.16618](http://arxiv.org/abs/2612.16618)|
 |**2026-12-10**|**Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks**|Zeshen Li et.al.|[2612.16402](http://arxiv.org/abs/2612.16402)|
@@ -237,7 +245,6 @@ _Updated on 2026.12.17_
 |**2026-10-31**|**UlaCache: Unified Logical Addressing for Sparse LLM Serving**|Isaac Zhu et.al.|[2610.29820](http://arxiv.org/abs/2610.29820)|
 |**2026-10-31**|**TRIAGE: Reliability- and Load-Conditioned Escalation for Two-Tier LLM Serving with a Semantic Evidence Judge**|Basavaraj R M et.al.|[2611.01174](http://arxiv.org/abs/2611.01174)|
 |**2026-10-31**|**Elastic Precision: Software-Hardware Co-Design of a Mixed-Precision Architecture for Long-Context LLM Inference**|Boyang Chen et.al.|[2611.00915](http://arxiv.org/abs/2611.00915)|
-|**2026-10-31**|**Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention**|Haozhan Tang et.al.|[2611.01022](http://arxiv.org/abs/2611.01022)|
 |**2026-10-30**|**HiState: Hierarchical Prefix Cache Management for Hybrid LLM Serving in Agentic Workloads**|Zaifeng Pan et.al.|[2610.41508](http://arxiv.org/abs/2610.41508)|
 |**2026-10-29**|**Shared Context, Separate Engines: Stateful Streaming Inference for Multimodal LLMs on Edge SoCs**|Yilong Li et.al.|[2610.35309](http://arxiv.org/abs/2610.35309)|
 |**2026-10-28**|**Budget-Aware Compression Pipeline for Single-GPU LLM Inference: Methods, Trade-offs, and Coupling Effects**|Hongyu Yu et.al.|[2608.30076_(EMNLP)](http://arxiv.org/abs/2608.30076)|

@@ -6,10 +6,11 @@ nav_order: 1
 
 # RAG Papers
 
-_Updated on 2026.12.17_
+_Updated on 2026.12.18_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-16**|**Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation**|Wei Liu et.al.|[2612.27440](http://arxiv.org/abs/2612.27440)|
 |**2026-12-14**|**Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning**|Qunhui Zhang et.al.|[2612.05414_(CHES)](http://arxiv.org/abs/2612.05414)|
 |**2026-12-13**|**Policy-Gated Verifiable Inference for GraphRAG**|AmirAli Hosseini Abrishami et.al.|[2612.20492](http://arxiv.org/abs/2612.20492)|
 |**2026-12-09**|**Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope**|Minghao Gan et.al.|[2612.14202](http://arxiv.org/abs/2612.14202)|
