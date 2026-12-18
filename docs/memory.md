@@ -10,6 +10,8 @@ _Updated on 2026.12.18_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-17**|**Towards a unified theory of catchment hydrology: Three laws of form shape a model matching deep-learning accuracy**|Xilin Xia et.al.|[2611.06382](http://arxiv.org/abs/2611.06382)|
+|**2026-12-17**|**From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents**|Zhuotao Lian et.al.|[2611.37500](http://arxiv.org/abs/2611.37500)|
 |**2026-12-17**|**Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness**|Ruoling Qi et.al.|[2612.19499](http://arxiv.org/abs/2612.19499)|
 |**2026-12-17**|**Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems**|Takumi Otsuka et.al.|[2612.28144](http://arxiv.org/abs/2612.28144)|
 |**2026-12-17**|**MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management**|Yukai Wu et.al.|[2612.29028](http://arxiv.org/abs/2612.29028)|
@@ -40,6 +42,19 @@ _Updated on 2026.12.18_
 |**2026-12-17**|**Persona in the Window: Text and Stale KV Cache as Two Representational Stores**|Changshen Han et.al.|[2612.09642](http://arxiv.org/abs/2612.09642)|
 |**2026-12-17**|**Composable and Exact Context Parallelism for Million-Token LLM Training**|Honghao Ma et.al.|[2612.28227](http://arxiv.org/abs/2612.28227)|
 |**2026-12-17**|**The Thermodynamic Value of Prediction with Quantum Memory**|Franz Gerhold et.al.|[2612.29371](http://arxiv.org/abs/2612.29371)|
+|**2026-12-17**|**Large language models tailor political information to users' stated and inferred beliefs**|Mostafa Miandari Hossein et.al.|[2612.29217_(SC)](http://arxiv.org/abs/2612.29217)|
+|**2026-12-17**|**From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents**|Hao Zhou et.al.|[2612.29081_(ICLR)](http://arxiv.org/abs/2612.29081)|
+|**2026-12-17**|**Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing**|Ziqi Yin et.al.|[2612.28972](http://arxiv.org/abs/2612.28972)|
+|**2026-12-17**|**Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling**|Shihao Xu et.al.|[2612.28948](http://arxiv.org/abs/2612.28948)|
+|**2026-12-17**|**DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs**|Yujie Ying et.al.|[2612.28713_(AAAI)](http://arxiv.org/abs/2612.28713)|
+|**2026-12-17**|**SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation**|Hao Chen et.al.|[2612.29342_(GROUP)](http://arxiv.org/abs/2612.29342)|
+|**2026-12-17**|**HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks**|Baorui Ma et.al.|[2612.29099](http://arxiv.org/abs/2612.29099)|
+|**2026-12-17**|**Native-RUA: Learning to Use Robots Beyond Action Policies**|Zidong Wang et.al.|[2612.28879](http://arxiv.org/abs/2612.28879)|
+|**2026-12-17**|**ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments**|Haoyuan Chen et.al.|[2612.28817_(WWW)](http://arxiv.org/abs/2612.28817)|
+|**2026-12-17**|**The Non-Player Character Bank**|Xiao Zhang et.al.|[2612.28679_(ICLR)](http://arxiv.org/abs/2612.28679)|
+|**2026-12-17**|**CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents**|Xu Zheng et.al.|[2612.28569](http://arxiv.org/abs/2612.28569)|
+|**2026-12-17**|**GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements**|Xinyi Zhou et.al.|[2612.28293](http://arxiv.org/abs/2612.28293)|
+|**2026-12-17**|**Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions**|Qichang Zheng et.al.|[2612.27996](http://arxiv.org/abs/2612.27996)|
 |**2026-12-16**|**MarkovSim: an LLM Agent Harness with Bounded Context for Long-Horizon Computational Simulation**|Yeui-Lung Lei et.al.|[2610.35349_(DATE)](http://arxiv.org/abs/2610.35349)|
 |**2026-12-16**|**Measuring LLM Agent Defenses by Layer: Layer-Resolved Measurement and Envelope-LLM-Agent Tri-Layer Framework**|Yuelin Han et.al.|[2611.23844](http://arxiv.org/abs/2611.23844)|
 |**2026-12-16**|**Query-Aware vs. Query-Agnostic Training-Free Video Token Pruning in Multimodal LLMs**|Divya Kothandaraman et.al.|[2611.25537](http://arxiv.org/abs/2611.25537)|
@@ -77,6 +92,7 @@ _Updated on 2026.12.18_
 |**2026-12-16**|**acumen: optimizing package-specific agentic skills**|Pau Badia-i-Mompel et.al.|[2612.27552](http://arxiv.org/abs/2612.27552)|
 |**2026-12-16**|**Model Compression and Inference Acceleration for Large Language Models: A Survey**|Weizhong Huang et.al.|[2612.27335](http://arxiv.org/abs/2612.27335)|
 |**2026-12-16**|**Scaling Unattended Evolution of Robot-Use Agents in the Real World**|Ting Mao et.al.|[2612.27471](http://arxiv.org/abs/2612.27471)|
+|**2026-12-16**|**Energy-Efficient LLM-Based Decompilation via a Two-Stage Pipeline on Constrained Hardware**|Rodolphe Picot et.al.|[2612.27649](http://arxiv.org/abs/2612.27649)|
 |**2026-12-15**|**EdgePace: Deadline- and Freshness-Aware LLM Scheduling on Unified-Memory Platforms**|Teng Mei et.al.|[2610.37307](http://arxiv.org/abs/2610.37307)|
 |**2026-12-15**|**MemCredit: From Relevance to Utility for Decision-Time Memory in Long-Horizon Web Agents**|Quanjiang Guo et.al.|[2611.15600](http://arxiv.org/abs/2611.15600)|
 |**2026-12-15**|**Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents**|Hejia Zhang et.al.|[2611.22245](http://arxiv.org/abs/2611.22245)|
@@ -352,7 +368,6 @@ _Updated on 2026.12.18_
 |**2026-12-08**|**Uvac: Resource-Curve-Driven Predictive Scheduler for Agentic AI Sandboxes**|Nevena Stojkovic et.al.|[2612.13915](http://arxiv.org/abs/2612.13915)|
 |**2026-12-07**|**The Hitchhiker's Guide to Agentic AI: From Foundations to Systems**|Haggai Roitman et.al.|[2606.24937](http://arxiv.org/abs/2606.24937)|
 |**2026-12-07**|**EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts**|Xinyi Xu et.al.|[2611.03868](http://arxiv.org/abs/2611.03868)|
-|**2026-12-07**|**From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents**|Zhuotao Lian et.al.|[2611.37500](http://arxiv.org/abs/2611.37500)|
 |**2026-12-07**|**MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution**|Litong Liu et.al.|[2611.36706](http://arxiv.org/abs/2611.36706)|
 |**2026-12-07**|**GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents**|Tao Yu et.al.|[2612.05422](http://arxiv.org/abs/2612.05422)|
 |**2026-12-07**|**FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control**|Amir Jalalirad et.al.|[2612.06285](http://arxiv.org/abs/2612.06285)|
@@ -1245,7 +1260,6 @@ _Updated on 2026.12.18_
 |**2026-11-04**|**LifeVal: Evaluating AI Model Performance on Personalized Agentic Consumer Tasks**|Jenny Yang et.al.|[2611.06687](http://arxiv.org/abs/2611.06687)|
 |**2026-11-04**|**Robocasa-Mem: Benchmarking Environment and Process Memory in Long-Horizon Mobile Manipulation**|Sihang Chen et.al.|[2611.06475](http://arxiv.org/abs/2611.06475)|
 |**2026-11-04**|**SUMONE: A Simple and Efficient Summarizer for Plug-and-Play Agent Memory**|Jizhe Zhang et.al.|[2611.06445](http://arxiv.org/abs/2611.06445)|
-|**2026-11-04**|**From hydrological laws to catchment models: A process-based model matches deep-learning accuracy on three continents**|Xilin Xia et.al.|[2611.06382](http://arxiv.org/abs/2611.06382)|
 |**2026-11-04**|**Verified Implementation of the Next-gen Borrow Checking Algorithm for Rust via Abstract Interpretation**|Jinhua Wu et.al.|[2611.06319](http://arxiv.org/abs/2611.06319)|
 |**2026-11-04**|**Shallow Encoding Emits Deep Memories**|Mingyuan Ma et.al.|[2611.06084](http://arxiv.org/abs/2611.06084)|
 |**2026-11-04**|**TileQuant: Tile as the Precision-Allocation Unit for LLM Mixed-Precision Post-Training Quantization**|Hanzhi Zhang et.al.|[2611.07217](http://arxiv.org/abs/2611.07217)|
@@ -1466,6 +1480,7 @@ _Updated on 2026.12.18_
 |**2026-10-27**|**SkillMem: Compact External Skill Memory for Latent Multi-Agent Reasoning**|Yuxuan Zhu et.al.|[2610.37935](http://arxiv.org/abs/2610.37935)|
 |**2026-10-27**|**metalSPARSE: A 2:4 Semi-Structured Sparse GEMV Kernel for Apple Silicon GPUs**|Tek Raj Awasthi et.al.|[2611.14545](http://arxiv.org/abs/2611.14545)|
 |**2026-10-27**|**ROSS: Dual-Plane Simulation for Efficient and Accurate LLM Serving Systems**|Ye Cao et.al.|[2611.34978](http://arxiv.org/abs/2611.34978)|
+|**2026-10-27**|**Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval**|Arun Menon et.al.|[2612.27248_(KDD)](http://arxiv.org/abs/2612.27248)|
 |**2026-10-26**|**The Geometry of Agent Memory: Forecasting Retrieval-Bound Memory Failures, and Characterizing Its Limits**|Iliya Zhechev et.al.|[2610.26433_(NeurIPS)](http://arxiv.org/abs/2610.26433)|
 |**2026-10-26**|**ProactEgoMem: Benchmarking Proactive Memory in Streaming Egocentric Video**|Ruotong Liao et.al.|[2610.30089](http://arxiv.org/abs/2610.30089)|
 |**2026-10-26**|**The Value of Memory in Language Agents**|Zehao Lin et.al.|[2610.31303](http://arxiv.org/abs/2610.31303)|

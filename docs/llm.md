@@ -17,6 +17,10 @@ _Updated on 2026.12.18_
 |**2026-12-17**|**ToolKV: Turning Tool Waits into Scheduling Opportunities for Programmatic Tool-Calling Agents**|Haojie Lei et.al.|[2612.27994](http://arxiv.org/abs/2612.27994)|
 |**2026-12-17**|**FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration**|Ziming Dai et.al.|[2612.28330](http://arxiv.org/abs/2612.28330)|
 |**2026-12-17**|**Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs**|Byeongho Yu et.al.|[2612.27979](http://arxiv.org/abs/2612.27979)|
+|**2026-12-17**|**Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving**|Akshat Valse et.al.|[2612.29390](http://arxiv.org/abs/2612.29390)|
+|**2026-12-17**|**Building Agentic Inference Platforms: The Case for Storage**|Jonathan Terner et.al.|[2612.29155](http://arxiv.org/abs/2612.29155)|
+|**2026-12-17**|**From Relevance to Utility: Yuanbao Search for LLM Agents**|Yu Lu et.al.|[2612.29115](http://arxiv.org/abs/2612.29115)|
+|**2026-12-17**|**BLoCS-GDN: Block-Level Streaming and Cooperative Scheduling for Efficient Gated DeltaNet**|Jiayi Wang et.al.|[2612.27978](http://arxiv.org/abs/2612.27978)|
 |**2026-12-16**|**EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving**|Zuxi Chen et.al.|[2612.26085](http://arxiv.org/abs/2612.26085)|
 |**2026-12-16**|**Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving**|Yunlong Lyu et.al.|[2612.26615](http://arxiv.org/abs/2612.26615)|
 |**2026-12-16**|**RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution**|Yaoqi Chen et.al.|[2612.25912](http://arxiv.org/abs/2612.25912)|
