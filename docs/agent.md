@@ -6,10 +6,14 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.20_
+_Updated on 2026.12.21_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-18**|**Obligo: Serving Hybrid LLM Agents via Recovery Obligations**|Shanfeng Huang et.al.|[2612.30793](http://arxiv.org/abs/2612.30793)|
+|**2026-12-18**|**iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices**|Sajad H. Al Hamada et.al.|[2612.29803](http://arxiv.org/abs/2612.29803)|
+|**2026-12-18**|**Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence**|Yihong Tang et.al.|[2612.30761](http://arxiv.org/abs/2612.30761)|
+|**2026-12-18**|**LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation**|Shuyao Shi et.al.|[2612.30051](http://arxiv.org/abs/2612.30051)|
 |**2026-12-17**|**Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents**|Feiyu Gavin Zhu et.al.|[2610.01892_(ICLR)](http://arxiv.org/abs/2610.01892)|
 |**2026-12-17**|**Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention**|Haozhan Tang et.al.|[2611.01022](http://arxiv.org/abs/2611.01022)|
 |**2026-12-17**|**Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency**|Gianluca De Stefano et.al.|[2612.13578](http://arxiv.org/abs/2612.13578)|
@@ -226,6 +230,7 @@ _Updated on 2026.12.20_
 |**2026-11-05**|**MORTIS: Compiler-Guided KV-Cache Management for LLM Agent Programs**|Xiaoyu Ma et.al.|[2611.08638](http://arxiv.org/abs/2611.08638)|
 |**2026-11-04**|**MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability**|Qizhi Chu et.al.|[2610.04672](http://arxiv.org/abs/2610.04672)|
 |**2026-11-04**|**Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing**|Zimu Liu et.al.|[2611.05873](http://arxiv.org/abs/2611.05873)|
+|**2026-11-04**|**Caesura: SLO-Aware Prefill Scheduling with Release-Aware Rollout for Bursty Traffic**|Zhixiang Zhou et.al.|[2612.30744](http://arxiv.org/abs/2612.30744)|
 |**2026-11-03**|**NORmal: Architecting 3D Ferroelectric NOR Flash as Main Memory -- From Co-Fabricated BEOL Arrays to 200B-Class Multi-Agent LLMs in a Smartphone**|Zhuoran Li et.al.|[2610.40000](http://arxiv.org/abs/2610.40000)|
 |**2026-11-03**|**HyPAIC: Personal AI Computer with High Bandwidth Flash for High Performance Trillion-Parameter LLM Inference**|Minho Ha et.al.|[2611.04144](http://arxiv.org/abs/2611.04144)|
 |**2026-11-03**|**CacheBridge: Efficient Cross-Model KV Transfer for Multi-Model LLM Serving**|Xingyu Qu et.al.|[2609.00891](http://arxiv.org/abs/2609.00891)|
