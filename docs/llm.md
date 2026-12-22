@@ -6,7 +6,7 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.21_
+_Updated on 2026.12.22_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
