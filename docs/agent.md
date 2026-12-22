@@ -10,10 +10,28 @@ _Updated on 2026.12.22_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-21**|**ORACLE: A Concurrency-Aware Routing and Scheduling Mechanism for Agentic AI**|Ritik Raj et.al.|[2607.22465](http://arxiv.org/abs/2607.22465)|
+|**2026-12-21**|**Can LLM Agents Communicate Without Autoregression? Thought Blocks for Latent Multi-Agent Collaboration**|Zhenhan Guan et.al.|[2610.23056](http://arxiv.org/abs/2610.23056)|
+|**2026-12-21**|**EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents**|Hyesung Jeon et.al.|[2612.17597](http://arxiv.org/abs/2612.17597)|
+|**2026-12-21**|**ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back**|Chanyoung Moon et.al.|[2612.34404](http://arxiv.org/abs/2612.34404)|
+|**2026-12-21**|**Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents**|Zixuan Chen et.al.|[2612.34363](http://arxiv.org/abs/2612.34363)|
+|**2026-12-21**|**Urgency: Slack-Based Request Scheduling for LLM Serving with Heterogeneous Latency SLOs**|Haoyu Gong et.al.|[2612.33869](http://arxiv.org/abs/2612.33869)|
+|**2026-12-21**|**TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation**|Jiarui Zhang et.al.|[2612.35191](http://arxiv.org/abs/2612.35191)|
+|**2026-12-21**|**StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains**|Ziming Mao et.al.|[2612.35240](http://arxiv.org/abs/2612.35240)|
+|**2026-12-20**|**The FrontierOR Challenge: Agentic Algorithm Design for Operations Research**|Hai Wang et.al.|[2611.26171_(DATE)](http://arxiv.org/abs/2611.26171)|
+|**2026-12-20**|**Downshift: Dynamic KV Cache Quantization to Avoid Preemption in LLM Serving**|Tianle Zhou et.al.|[2612.18060](http://arxiv.org/abs/2612.18060)|
+|**2026-12-20**|**Model as Inference Advisor: Leveraging LLM Semantics for Agentic KV Cache Scheduling**|Zewen Huang et.al.|[2612.33167](http://arxiv.org/abs/2612.33167)|
+|**2026-12-20**|**Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing Demand Response**|Wooyoung Jung et.al.|[2612.33173](http://arxiv.org/abs/2612.33173)|
+|**2026-12-19**|**The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation**|Wenhui Jin et.al.|[2612.31933](http://arxiv.org/abs/2612.31933)|
+|**2026-12-19**|**Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput**|Sicheng Zhao et.al.|[2612.31832](http://arxiv.org/abs/2612.31832)|
+|**2026-12-19**|**ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving**|Eunyeong Cho et.al.|[2612.31797](http://arxiv.org/abs/2612.31797)|
+|**2026-12-19**|**Prompt Injection That Survives Recovery in LLM Agents**|S M Asif Hossain et.al.|[2612.31782_(AAAI)](http://arxiv.org/abs/2612.31782)|
+|**2026-12-18**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
 |**2026-12-18**|**Obligo: Serving Hybrid LLM Agents via Recovery Obligations**|Shanfeng Huang et.al.|[2612.30793](http://arxiv.org/abs/2612.30793)|
 |**2026-12-18**|**iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices**|Sajad H. Al Hamada et.al.|[2612.29803](http://arxiv.org/abs/2612.29803)|
 |**2026-12-18**|**Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence**|Yihong Tang et.al.|[2612.30761](http://arxiv.org/abs/2612.30761)|
 |**2026-12-18**|**LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation**|Shuyao Shi et.al.|[2612.30051](http://arxiv.org/abs/2612.30051)|
+|**2026-12-18**|**Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing**|Brian Freeman et.al.|[2612.31632](http://arxiv.org/abs/2612.31632)|
 |**2026-12-17**|**Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents**|Feiyu Gavin Zhu et.al.|[2610.01892_(ICLR)](http://arxiv.org/abs/2610.01892)|
 |**2026-12-17**|**Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention**|Haozhan Tang et.al.|[2611.01022](http://arxiv.org/abs/2611.01022)|
 |**2026-12-17**|**Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency**|Gianluca De Stefano et.al.|[2612.13578](http://arxiv.org/abs/2612.13578)|
@@ -31,7 +49,6 @@ _Updated on 2026.12.22_
 |**2026-12-16**|**Penro Loop: The Endless Ascent Inside a Finite Context Window**|Xiangjin Xie et.al.|[2612.27532](http://arxiv.org/abs/2612.27532)|
 |**2026-12-15**|**SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling**|Jiahao Wang et.al.|[2607.08565](http://arxiv.org/abs/2607.08565)|
 |**2026-12-15**|**Rethinking KV Cache Eviction for Agentic LLM Serving**|Jiakun Fan et.al.|[2611.00391](http://arxiv.org/abs/2611.00391)|
-|**2026-12-15**|**EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents**|Hyesung Jeon et.al.|[2612.17597](http://arxiv.org/abs/2612.17597)|
 |**2026-12-15**|**Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory**|Yingming Mao et.al.|[2612.24831](http://arxiv.org/abs/2612.24831)|
 |**2026-12-15**|**Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes**|Rishi Ravikumar et.al.|[2612.24258](http://arxiv.org/abs/2612.24258)|
 |**2026-12-15**|**CoKV: Accelerating Multi-Agent Serving with KV Page Ownership**|Zezhou Wang et.al.|[2612.23532](http://arxiv.org/abs/2612.23532)|
@@ -52,8 +69,6 @@ _Updated on 2026.12.22_
 |**2026-12-13**|**Interlace: Reclaiming Host KV Cache for LLM Agent Workflows**|Hailiang Zhao et.al.|[2612.20381](http://arxiv.org/abs/2612.20381)|
 |**2026-12-12**|**SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs**|Tianao Li et.al.|[2612.19820](http://arxiv.org/abs/2612.19820)|
 |**2026-12-11**|**RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers**|Tianyuan Wu et.al.|[2612.05815](http://arxiv.org/abs/2612.05815)|
-|**2026-12-11**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
-|**2026-12-11**|**Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision**|Tianle Zhou et.al.|[2612.18060](http://arxiv.org/abs/2612.18060)|
 |**2026-12-11**|**KCert: A Verified Optimizing Compiler for GPU Kernels**|Aananth Venkatesh et.al.|[2612.18795](http://arxiv.org/abs/2612.18795)|
 |**2026-12-11**|**RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving**|Juntong Wu et.al.|[2612.18163](http://arxiv.org/abs/2612.18163)|
 |**2026-12-11**|**Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**|Shengming Yin et.al.|[2612.18943](http://arxiv.org/abs/2612.18943)|
@@ -164,7 +179,6 @@ _Updated on 2026.12.22_
 |**2026-11-19**|**Characterizing High Bandwidth Flash for LLM Serving**|Zack Yu et.al.|[2609.39131_(DATE)](http://arxiv.org/abs/2609.39131)|
 |**2026-11-19**|**TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management and Layer-Wise Streaming**|Jinbin Luo et.al.|[2611.26619](http://arxiv.org/abs/2611.26619)|
 |**2026-11-19**|**Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line Stalls in the Request Queue**|Rishabh Ravi et.al.|[2611.26435](http://arxiv.org/abs/2611.26435)|
-|**2026-11-19**|**The FrontierOR Challenge: Agentic Algorithm Design for Operations Research**|Hai Wang et.al.|[2611.26171](http://arxiv.org/abs/2611.26171)|
 |**2026-11-19**|**FrontierReplay: Split-Free Exact Prefix Caching for Hybrid Language Models**|Zekun Wang et.al.|[2611.26020](http://arxiv.org/abs/2611.26020)|
 |**2026-11-18**|**A Flat KV Cache Storage Architecture for LLM Serving**|Xin Huang et.al.|[2610.38355](http://arxiv.org/abs/2610.38355)|
 |**2026-11-18**|**Say Shibboleth: Fingerprinting the LLMs and Harnesses Behind Agentic Attacks**|Dario Pasquini et.al.|[2611.12386](http://arxiv.org/abs/2611.12386)|
@@ -271,7 +285,6 @@ _Updated on 2026.12.22_
 |**2026-10-17**|**ATTUNER: Recomputation-Free Agentic Context KV Reuse**|Xinghao Chen et.al.|[2609.36722](http://arxiv.org/abs/2609.36722)|
 |**2026-10-17**|**EdgeKernelBench: Unified LLM-Driven Kernel Generation for Edge Backends**|Yuhua Zheng et.al.|[2610.24648](http://arxiv.org/abs/2610.24648)|
 |**2026-10-16**|**DLite: History-free Speculative Decoding for Agentic AI**|Jiaming Xu et.al.|[2610.23787](http://arxiv.org/abs/2610.23787)|
-|**2026-10-16**|**Thought Blocks: Non-Autoregressive Latent Communication for Multi-Agent Systems via Trajectory-to-State Compilation**|Zhenhan Guan et.al.|[2610.23056](http://arxiv.org/abs/2610.23056)|
 |**2026-10-16**|**Understanding KV Residency in Production-Scale Agentic LLM Workloads**|Mayank Arya et.al.|[2610.22863](http://arxiv.org/abs/2610.22863)|
 |**2026-10-16**|**On the possibilities and limitations of LLM-based multi-agent systems for multi-criteria decision-making in healthcare operations management**|Marco Boresta et.al.|[2610.23673](http://arxiv.org/abs/2610.23673)|
 |**2026-10-16**|**Cortex: A Fixed-Point Theory of Governed Coding Agents - Technical Report**|Marius-Constantin Dinu et.al.|[2610.24255](http://arxiv.org/abs/2610.24255)|
@@ -326,7 +339,6 @@ _Updated on 2026.12.22_
 |**2026-10-02**|**EdgeAgent: Orchestrating On-Device LLM inference for End-User Multi-Agent Systems on CPU-GPU Unified Memory Architectures**|Yuhai Long et.al.|[2610.03394](http://arxiv.org/abs/2610.03394)|
 |**2026-10-02**|**Defense-in-Depth at the Perception-Reasoning Interface of LLM-Centric Agentic UAV Swarms**|Mohammadhossein Homaei et.al.|[2610.03319](http://arxiv.org/abs/2610.03319)|
 |**2026-10-02**|**Ask, Relax, or Act? Evaluating Actionable Indeterminacy in LLM Preference Reasoning**|Ang Li et.al.|[2610.03102](http://arxiv.org/abs/2610.03102)|
-|**2026-10-01**|**ORACLE: Agentic AI Orchestrator Routing Via Adaptive Verifier Calibration Feedback**|Ritik Raj et.al.|[2607.22465](http://arxiv.org/abs/2607.22465)|
 |**2026-10-01**|**Serving a Revisable World: Versioned Execution for Interruptible Agents**|Yanxin Zhang et.al.|[2610.01160](http://arxiv.org/abs/2610.01160)|
 |**2026-10-01**|**Mimir: Physics-Grounded LLM Agents for Long-Horizon Irrigation Control**|Yimeng Liu et.al.|[2610.02038](http://arxiv.org/abs/2610.02038)|
 |**2026-10-01**|**TRACE: Tackling Real-World Resource Assignment Problems via Agentic Heuristic Design**|Jose A. Ayala-Romero et.al.|[2610.01887](http://arxiv.org/abs/2610.01887)|
