@@ -6,12 +6,14 @@ nav_order: 1
 
 # RAG Papers
 
-_Updated on 2026.12.23_
+_Updated on 2026.12.24_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-23**|**When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search**|Takumi Yamaguchi et.al.|[2612.38552_(AAAI)](http://arxiv.org/abs/2612.38552)|
 |**2026-12-22**|**Title Anchors Help, Tested Co-occurrence Edges Do Not: A Component Analysis of LLM-Free Entity Graphs on Wikipedia Multi-Hop Benchmarks**|Yawar Azad et.al.|[2612.36692](http://arxiv.org/abs/2612.36692)|
 |**2026-12-22**|**CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction**|Wenzhuo Fan et.al.|[2612.36662](http://arxiv.org/abs/2612.36662)|
+|**2026-12-22**|**Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions**|Thiago B. Pereira et.al.|[2612.37853](http://arxiv.org/abs/2612.37853)|
 |**2026-12-21**|**A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark**|Sojung Lucia Kim et.al.|[2612.34231](http://arxiv.org/abs/2612.34231)|
 |**2026-12-18**|**KNIT: Recovering the Passage That Top-k Truncation Cuts**|Zongye Lyu et.al.|[2612.30020_(ICLR)](http://arxiv.org/abs/2612.30020)|
 |**2026-12-16**|**Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation**|Wei Liu et.al.|[2612.27440](http://arxiv.org/abs/2612.27440)|

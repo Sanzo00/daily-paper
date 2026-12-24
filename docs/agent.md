@@ -6,18 +6,27 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.23_
+_Updated on 2026.12.24_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-23**|**MemT-1.0: Towards Memory-Native Evolution**|Zhiyu Li et.al.|[2610.26825](http://arxiv.org/abs/2610.26825)|
+|**2026-12-23**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
+|**2026-12-23**|**KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances**|Ya Zhang et.al.|[2612.36911](http://arxiv.org/abs/2612.36911)|
+|**2026-12-23**|**FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation**|Zhiyang Chen et.al.|[2612.37731](http://arxiv.org/abs/2612.37731)|
+|**2026-12-23**|**Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving**|Euijun Chung et.al.|[2612.38927](http://arxiv.org/abs/2612.38927)|
+|**2026-12-23**|**Atrium: Toward Oracle-Level KV Cache Management**|Yangmin Li et.al.|[2612.38356](http://arxiv.org/abs/2612.38356)|
+|**2026-12-23**|**Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning**|Yaoxin Wu et.al.|[2612.39379](http://arxiv.org/abs/2612.39379)|
+|**2026-12-23**|**PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents**|Zeyu Zhu et.al.|[2612.38940](http://arxiv.org/abs/2612.38940)|
+|**2026-12-23**|**Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair**|Jiawen Song et.al.|[2612.38524](http://arxiv.org/abs/2612.38524)|
+|**2026-12-23**|**SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents**|Kuan Xu et.al.|[2612.38480](http://arxiv.org/abs/2612.38480)|
+|**2026-12-23**|**KDA: Kernel Design Agents**|Dongyun Zou et.al.|[2612.38337](http://arxiv.org/abs/2612.38337)|
 |**2026-12-22**|**ATTUNER: Recomputation-Free Agentic Context KV Reuse**|Xinghao Chen et.al.|[2609.36722_(ICLR)](http://arxiv.org/abs/2609.36722)|
 |**2026-12-22**|**RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving**|Juntong Wu et.al.|[2612.18163](http://arxiv.org/abs/2612.18163)|
 |**2026-12-22**|**Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents**|Zixuan Chen et.al.|[2612.34363](http://arxiv.org/abs/2612.34363)|
 |**2026-12-22**|**Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput**|Sicheng Zhao et.al.|[2612.31832](http://arxiv.org/abs/2612.31832)|
 |**2026-12-22**|**AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference**|Hung-Chun Lin et.al.|[2612.37607_(ICLR)](http://arxiv.org/abs/2612.37607)|
-|**2026-12-22**|**KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances**|Ya Zhang et.al.|[2612.36911](http://arxiv.org/abs/2612.36911)|
 |**2026-12-22**|**Agentic Optimization for Hardware-Aware Large Language Model Compression**|Yingbing Huang et.al.|[2612.36110](http://arxiv.org/abs/2612.36110)|
-|**2026-12-22**|**FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation**|Zhiyang Chen et.al.|[2612.37731](http://arxiv.org/abs/2612.37731)|
 |**2026-12-22**|**Guardrails against herding and oscillation of large language model home energy agents in IoT demand response**|Hanwen Zhang et.al.|[2612.37185](http://arxiv.org/abs/2612.37185)|
 |**2026-12-22**|**Are You an Agent? MAC-Layer Detection of LLM-Agent Traffic with O-RAN dApps**|Valerio Triolo et.al.|[2612.36490](http://arxiv.org/abs/2612.36490)|
 |**2026-12-22**|**SwarmZoo: A Diagnostic Benchmark for Multi-Agent HPC Job Scheduling**|Hongwei Jin et.al.|[2612.36191](http://arxiv.org/abs/2612.36191)|
@@ -37,7 +46,6 @@ _Updated on 2026.12.23_
 |**2026-12-19**|**The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation**|Wenhui Jin et.al.|[2612.31933](http://arxiv.org/abs/2612.31933)|
 |**2026-12-19**|**ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving**|Eunyeong Cho et.al.|[2612.31797](http://arxiv.org/abs/2612.31797)|
 |**2026-12-19**|**Prompt Injection That Survives Recovery in LLM Agents**|S M Asif Hossain et.al.|[2612.31782_(AAAI)](http://arxiv.org/abs/2612.31782)|
-|**2026-12-18**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
 |**2026-12-18**|**Obligo: Serving Hybrid LLM Agents via Recovery Obligations**|Shanfeng Huang et.al.|[2612.30793](http://arxiv.org/abs/2612.30793)|
 |**2026-12-18**|**iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices**|Sajad H. Al Hamada et.al.|[2612.29803](http://arxiv.org/abs/2612.29803)|
 |**2026-12-18**|**Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence**|Yihong Tang et.al.|[2612.30761](http://arxiv.org/abs/2612.30761)|
@@ -173,7 +181,6 @@ _Updated on 2026.12.23_
 |**2026-11-24**|**Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement**|Chunlin Tian et.al.|[2611.32264](http://arxiv.org/abs/2611.32264)|
 |**2026-11-24**|**Separating Configuration from Adaptation: Verifiable Semantic-to-Executable Search for Financial Web Agents**|Chenxi Wang et.al.|[2612.02480](http://arxiv.org/abs/2612.02480)|
 |**2026-11-23**|**Cascade: Exploiting SLO-Aware latency budget for fair and high goodput LLM inference serving**|Muhammad Adnan et.al.|[2608.06557](http://arxiv.org/abs/2608.06557)|
-|**2026-11-23**|**MemT-1.0: Towards Memory-Native Evolution**|Zhiyu Li et.al.|[2610.26825](http://arxiv.org/abs/2610.26825)|
 |**2026-11-23**|**LiveLoRA: Exact KV Cache Migration Across LoRA Updates for LLM Agents**|Tianyi Huang et.al.|[2611.31105_(NeurIPS)](http://arxiv.org/abs/2611.31105)|
 |**2026-11-23**|**TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents**|Shulu Li et.al.|[2611.31118](http://arxiv.org/abs/2611.31118)|
 |**2026-11-23**|**AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents**|Zirui Zhu et.al.|[2611.30139](http://arxiv.org/abs/2611.30139)|
