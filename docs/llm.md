@@ -10,17 +10,24 @@ _Updated on 2026.12.24_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-23**|**TriShard: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**|Hao Yin et.al.|[2612.26616_(DATE)](http://arxiv.org/abs/2612.26616)|
+|**2026-12-23**|**KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances**|Ya Zhang et.al.|[2612.36911](http://arxiv.org/abs/2612.36911)|
+|**2026-12-23**|**SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving**|Zhuofan Zhao et.al.|[2612.39579](http://arxiv.org/abs/2612.39579)|
+|**2026-12-23**|**HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure**|Weikai Xu et.al.|[2612.39128](http://arxiv.org/abs/2612.39128)|
+|**2026-12-23**|**Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving**|Euijun Chung et.al.|[2612.38927](http://arxiv.org/abs/2612.38927)|
+|**2026-12-23**|**Pushing the Capacity-Throughput Frontier of High-bandwidth Flash via Sparse Attention in LLM**|Yongjoo Jang et.al.|[2612.38637_(CHI)](http://arxiv.org/abs/2612.38637)|
+|**2026-12-23**|**KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration**|Zixing Wang et.al.|[2612.38596](http://arxiv.org/abs/2612.38596)|
+|**2026-12-23**|**Atrium: Toward Oracle-Level KV Cache Management**|Yangmin Li et.al.|[2612.38356](http://arxiv.org/abs/2612.38356)|
+|**2026-12-23**|**DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation**|Zhuoyuan Yang et.al.|[2612.38243](http://arxiv.org/abs/2612.38243)|
 |**2026-12-22**|**Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix**|Runzhuo Gan et.al.|[2612.05370](http://arxiv.org/abs/2612.05370)|
 |**2026-12-22**|**Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput**|Sicheng Zhao et.al.|[2612.31832](http://arxiv.org/abs/2612.31832)|
 |**2026-12-22**|**Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents**|Zixuan Chen et.al.|[2612.34363](http://arxiv.org/abs/2612.34363)|
 |**2026-12-22**|**Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes**|Achref Rebai et.al.|[2612.36934](http://arxiv.org/abs/2612.36934)|
 |**2026-12-22**|**LLM-PTP: A Transparent and Adaptive GPU+PIM Co-Design for LLM Inference**|Gang Liu et.al.|[2612.36251_(ICC)](http://arxiv.org/abs/2612.36251)|
 |**2026-12-22**|**Post-Training Loops Do Work in Hybrid LLMs**|Binghui Xie et.al.|[2612.36244](http://arxiv.org/abs/2612.36244)|
-|**2026-12-22**|**KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances**|Ya Zhang et.al.|[2612.36911](http://arxiv.org/abs/2612.36911)|
 |**2026-12-21**|**It's the Cache Layer, Not the Issuer: Measuring LLM KV-Cache Restore from NVMe SSDs**|Dingsen Shi et.al.|[2610.21241](http://arxiv.org/abs/2610.21241)|
 |**2026-12-21**|**Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU**|Chenxuan Yao et.al.|[2612.14543](http://arxiv.org/abs/2612.14543)|
 |**2026-12-21**|**EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents**|Hyesung Jeon et.al.|[2612.17597](http://arxiv.org/abs/2612.17597)|
-|**2026-12-21**|**TriShard: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**|Hao Yin et.al.|[2612.26616_(ATC)](http://arxiv.org/abs/2612.26616)|
 |**2026-12-21**|**ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back**|Chanyoung Moon et.al.|[2612.34404](http://arxiv.org/abs/2612.34404)|
 |**2026-12-21**|**How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence**|Jioh Jung et.al.|[2612.33896](http://arxiv.org/abs/2612.33896)|
 |**2026-12-21**|**Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding**|Zengzipeng Tang et.al.|[2612.34111](http://arxiv.org/abs/2612.34111)|

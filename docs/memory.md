@@ -11,7 +11,9 @@ _Updated on 2026.12.24_
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
 |**2026-12-23**|**Mitigating Identity Essentialism in LLM Agents with Longitudinal Life Trajectories**|Hexi Wang et.al.|[2608.19621_(AAAI)](http://arxiv.org/abs/2608.19621)|
+|**2026-12-23**|**PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents**|Jian Zhong et.al.|[2610.29467_(NeurIPS)](http://arxiv.org/abs/2610.29467)|
 |**2026-12-23**|**TIMA: Test-Time Internalization for Agentic Memory**|Xiaohang Sui et.al.|[2611.35707](http://arxiv.org/abs/2611.35707)|
+|**2026-12-23**|**When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory**|Joongwon Chae et.al.|[2611.35443](http://arxiv.org/abs/2611.35443)|
 |**2026-12-23**|**Agentic Artificial Intelligence for Distributed Large Multimodal Models**|Zhuoyu Yao et.al.|[2612.18534](http://arxiv.org/abs/2612.18534)|
 |**2026-12-23**|**Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction**|Shilong Zou et.al.|[2612.28983](http://arxiv.org/abs/2612.28983)|
 |**2026-12-23**|**R$^2$-Transfer: Evidence-Grounded Verbal Reflection for Cross-City Few-Shot Forecasting**|Haichen Lyu et.al.|[2612.30525](http://arxiv.org/abs/2612.30525)|
@@ -56,6 +58,7 @@ _Updated on 2026.12.24_
 |**2026-12-23**|**Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation**|Seongyun Lee et.al.|[2612.38171_(ICLR)](http://arxiv.org/abs/2612.38171)|
 |**2026-12-23**|**Litchi: A Multiscale Agentic Simulator for Physical AI**|Wanqi Zhong et.al.|[2612.38163_(CHI)](http://arxiv.org/abs/2612.38163)|
 |**2026-12-23**|**Which User Preferences Survive an Agent Migration? Learning to Propose Harness Changes for a Frozen Foundation Model**|Yaxiao Liu et.al.|[2612.19988_(DATE)](http://arxiv.org/abs/2612.19988)|
+|**2026-12-22**|**Relaxation times of hidden memory from solvable random walks to language-model agents**|Yuhao Cai et.al.|[2612.09719](http://arxiv.org/abs/2612.09719)|
 |**2026-12-22**|**RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving**|Juntong Wu et.al.|[2612.18163](http://arxiv.org/abs/2612.18163)|
 |**2026-12-22**|**Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness**|Yuxuan Yan et.al.|[2612.30218_(DATE)](http://arxiv.org/abs/2612.30218)|
 |**2026-12-22**|**Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos**|Xuhang Shi et.al.|[2612.29983](http://arxiv.org/abs/2612.29983)|
@@ -610,7 +613,6 @@ _Updated on 2026.12.24_
 |**2026-12-06**|**Localizing Hallucinations:Weakly Supervised Spatio-Temporal Uncertainty Quantification in LLM Activations**|Javier Quiros et.al.|[2612.09359](http://arxiv.org/abs/2612.09359)|
 |**2026-12-06**|**RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench**|Jia-Peng Zhang et.al.|[2612.09980_(SC)](http://arxiv.org/abs/2612.09980)|
 |**2026-12-06**|**Decoupling Spatial Memory in Navigation World Models**|Wangtian Shen et.al.|[2612.09794_(AAAI)](http://arxiv.org/abs/2612.09794)|
-|**2026-12-06**|**Coarse complexity hides long-lived memory in confined non-commutative random walks**|Yuhao Cai et.al.|[2612.09719](http://arxiv.org/abs/2612.09719)|
 |**2026-12-06**|**Evolutionary Neuro-Fluid Morphogenesis: A Differentiable Agent-Based Framework for Open-Ended Behavioral Adaptation in Mass-Conserving Cellular Automata**|Karthik Rajesh et.al.|[2612.09488](http://arxiv.org/abs/2612.09488)|
 |**2026-12-06**|**Mnemotif: Theme-Centric Cognitive Augmentation for Agentic Melody Development in DAWs**|Youwei Feng et.al.|[2612.09442](http://arxiv.org/abs/2612.09442)|
 |**2026-12-06**|**BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization**|Weiye Yuan et.al.|[2611.38614_(GROUP)](http://arxiv.org/abs/2611.38614)|
@@ -893,7 +895,6 @@ _Updated on 2026.12.24_
 |**2026-11-26**|**EvoMoSkill: Evolving a Mixture-of-Skills for LLM Agents**|Kehua Feng et.al.|[2611.35621](http://arxiv.org/abs/2611.35621)|
 |**2026-11-26**|**Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference**|Yichen Long et.al.|[2611.35524](http://arxiv.org/abs/2611.35524)|
 |**2026-11-26**|**RedMem-Store: Characterizing and Optimizing Storage Engine for LLM User Memory at Production Scale**|Bing Tian et.al.|[2611.35522](http://arxiv.org/abs/2611.35522)|
-|**2026-11-26**|**When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory**|Joongwon Chae et.al.|[2611.35443](http://arxiv.org/abs/2611.35443)|
 |**2026-11-26**|**LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?**|Yuxiang Xie et.al.|[2611.36670](http://arxiv.org/abs/2611.36670)|
 |**2026-11-26**|**EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory**|Yiyan Ji et.al.|[2611.36464](http://arxiv.org/abs/2611.36464)|
 |**2026-11-26**|**Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models**|Radhika Motwani et.al.|[2611.36401](http://arxiv.org/abs/2611.36401)|
@@ -1012,7 +1013,6 @@ _Updated on 2026.12.24_
 |**2026-11-23**|**BRAG: Bayesian Retrieval Augmented Generation**|Javier Movellan et.al.|[2611.31656](http://arxiv.org/abs/2611.31656)|
 |**2026-11-23**|**Distributed Time-Varying Resource Allocation in Open Networks**|Thinh T. Doan et.al.|[2611.31560](http://arxiv.org/abs/2611.31560)|
 |**2026-11-23**|**Query Obfuscation with Embedding-Optimized Noise (EON): A Representational Blindspot in Agentic Retrieval**|Ankit Gupta et.al.|[2611.31344](http://arxiv.org/abs/2611.31344)|
-|**2026-11-22**|**PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents**|Jian Zhong et.al.|[2610.29467_(NeurIPS)](http://arxiv.org/abs/2610.29467)|
 |**2026-11-22**|**Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs**|Feng Cheng et.al.|[2611.29497_(MICRO)](http://arxiv.org/abs/2611.29497)|
 |**2026-11-22**|**Emotion-Aware and Context-Grounded Dialogue Agents for Personalized Video Game Interactions**|Michael Adjeisah et.al.|[2611.29372](http://arxiv.org/abs/2611.29372)|
 |**2026-11-22**|**From Vanishing Gradients to Recursive Self-Improvement: Evaluating the Most Influential Papers in Large Language Model Evolution (1997-2026)**|Saadh Jawwadh et.al.|[2611.29303](http://arxiv.org/abs/2611.29303)|
