@@ -6,10 +6,11 @@ nav_order: 1
 
 # RAG Papers
 
-_Updated on 2026.12.24_
+_Updated on 2026.12.25_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-24**|**PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs**|Ahmet Emin Yetkin et.al.|[2612.40521_(SC)](http://arxiv.org/abs/2612.40521)|
 |**2026-12-23**|**When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search**|Takumi Yamaguchi et.al.|[2612.38552_(AAAI)](http://arxiv.org/abs/2612.38552)|
 |**2026-12-22**|**Title Anchors Help, Tested Co-occurrence Edges Do Not: A Component Analysis of LLM-Free Entity Graphs on Wikipedia Multi-Hop Benchmarks**|Yawar Azad et.al.|[2612.36692](http://arxiv.org/abs/2612.36692)|
 |**2026-12-22**|**CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction**|Wenzhuo Fan et.al.|[2612.36662](http://arxiv.org/abs/2612.36662)|

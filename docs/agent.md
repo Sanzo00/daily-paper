@@ -6,10 +6,13 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.24_
+_Updated on 2026.12.25_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-24**|**The FrontierOR Challenge: Agentic Algorithm Design for Operations Research**|Hai Wang et.al.|[2611.26171_(DATE)](http://arxiv.org/abs/2611.26171)|
+|**2026-12-24**|**CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents**|Avinash Patnala et.al.|[2612.35695](http://arxiv.org/abs/2612.35695)|
+|**2026-12-24**|**RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes**|Tingfeng Lan et.al.|[2612.40527](http://arxiv.org/abs/2612.40527)|
 |**2026-12-23**|**MemT-1.0: Towards Memory-Native Evolution**|Zhiyu Li et.al.|[2610.26825](http://arxiv.org/abs/2610.26825)|
 |**2026-12-23**|**Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments**|Yuan Gao et.al.|[2612.06559](http://arxiv.org/abs/2612.06559)|
 |**2026-12-23**|**KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances**|Ya Zhang et.al.|[2612.36911](http://arxiv.org/abs/2612.36911)|
@@ -38,8 +41,6 @@ _Updated on 2026.12.24_
 |**2026-12-21**|**TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation**|Jiarui Zhang et.al.|[2612.35191](http://arxiv.org/abs/2612.35191)|
 |**2026-12-21**|**StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains**|Ziming Mao et.al.|[2612.35240](http://arxiv.org/abs/2612.35240)|
 |**2026-12-21**|**DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving**|Chao Fei et.al.|[2612.35756](http://arxiv.org/abs/2612.35756)|
-|**2026-12-21**|**CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents**|Avinash Patnala et.al.|[2612.35695](http://arxiv.org/abs/2612.35695)|
-|**2026-12-20**|**The FrontierOR Challenge: Agentic Algorithm Design for Operations Research**|Hai Wang et.al.|[2611.26171_(DATE)](http://arxiv.org/abs/2611.26171)|
 |**2026-12-20**|**Downshift: Dynamic KV Cache Quantization to Avoid Preemption in LLM Serving**|Tianle Zhou et.al.|[2612.18060](http://arxiv.org/abs/2612.18060)|
 |**2026-12-20**|**Model as Inference Advisor: Leveraging LLM Semantics for Agentic KV Cache Scheduling**|Zewen Huang et.al.|[2612.33167](http://arxiv.org/abs/2612.33167)|
 |**2026-12-20**|**Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing Demand Response**|Wooyoung Jung et.al.|[2612.33173](http://arxiv.org/abs/2612.33173)|
