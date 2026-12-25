@@ -10,6 +10,7 @@ _Updated on 2026.12.25_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-24**|**PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents**|Jian Zhong et.al.|[2610.29467_(NeurIPS)](http://arxiv.org/abs/2610.29467)|
 |**2026-12-24**|**AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents**|Bo Liu et.al.|[2612.14827](http://arxiv.org/abs/2612.14827)|
 |**2026-12-24**|**MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting**|Jiayang Wu et.al.|[2612.20403](http://arxiv.org/abs/2612.20403)|
 |**2026-12-24**|**Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems**|Takumi Otsuka et.al.|[2612.28144](http://arxiv.org/abs/2612.28144)|
@@ -37,8 +38,15 @@ _Updated on 2026.12.25_
 |**2026-12-24**|**PanPipe: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training**|Lingyun Zhang et.al.|[2612.40826](http://arxiv.org/abs/2612.40826)|
 |**2026-12-24**|**Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice**|Hao Wang et.al.|[2612.40610](http://arxiv.org/abs/2612.40610)|
 |**2026-12-24**|**eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs**|Runjing Song et.al.|[2612.40642](http://arxiv.org/abs/2612.40642)|
+|**2026-12-24**|**TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report**|Sagnik Basu et.al.|[2612.40402](http://arxiv.org/abs/2612.40402)|
+|**2026-12-24**|**LLM-Assisted Resource-Aware Online AutoML for IoT Intrusion Detection**|Fatemeh Dehrouyeh et.al.|[2612.40143](http://arxiv.org/abs/2612.40143)|
+|**2026-12-24**|**Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections**|Jiho Choi et.al.|[2612.41273](http://arxiv.org/abs/2612.41273)|
+|**2026-12-24**|**MoRA-World: A World Robots Can Practice In**|Ye Fang et.al.|[2612.40964](http://arxiv.org/abs/2612.40964)|
+|**2026-12-24**|**Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback**|Weiyao Zhang et.al.|[2612.40783](http://arxiv.org/abs/2612.40783)|
+|**2026-12-24**|**Rill: Reclaiming Memory from Live Agent MicroVMs**|Xinkui Zhao et.al.|[2612.40713](http://arxiv.org/abs/2612.40713)|
+|**2026-12-24**|**Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists**|Zijing Wu et.al.|[2612.40577](http://arxiv.org/abs/2612.40577)|
+|**2026-12-24**|**From One Bit to Logarithmic Messages: Efficient Computation in Anonymous Dynamic Networks**|Niccolo' Castronuovo et.al.|[2612.40541](http://arxiv.org/abs/2612.40541)|
 |**2026-12-23**|**Mitigating Identity Essentialism in LLM Agents with Longitudinal Life Trajectories**|Hexi Wang et.al.|[2608.19621_(AAAI)](http://arxiv.org/abs/2608.19621)|
-|**2026-12-23**|**PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents**|Jian Zhong et.al.|[2610.29467_(NeurIPS)](http://arxiv.org/abs/2610.29467)|
 |**2026-12-23**|**TIMA: Test-Time Internalization for Agentic Memory**|Xiaohang Sui et.al.|[2611.35707](http://arxiv.org/abs/2611.35707)|
 |**2026-12-23**|**When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory**|Joongwon Chae et.al.|[2611.35443](http://arxiv.org/abs/2611.35443)|
 |**2026-12-23**|**Agentic Artificial Intelligence for Distributed Large Multimodal Models**|Zhuoyu Yao et.al.|[2612.18534](http://arxiv.org/abs/2612.18534)|
@@ -1159,6 +1167,7 @@ _Updated on 2026.12.25_
 |**2026-11-18**|**Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents**|Ziyan Yang et.al.|[2611.25123](http://arxiv.org/abs/2611.25123)|
 |**2026-11-18**|**Attacks and Defenses in Decentralized Multi-Agent Systems with Hop-by-Hop Task Decomposition and Delegation**|Matthew D. Laws et.al.|[2611.25056](http://arxiv.org/abs/2611.25056)|
 |**2026-11-18**|**BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill**|Fang Chen et.al.|[2611.26657](http://arxiv.org/abs/2611.26657)|
+|**2026-11-18**|**DevMem: An Efficient On-Device Personal Memory System for Smartphones**|Jiahe Dou et.al.|[2612.39862](http://arxiv.org/abs/2612.39862)|
 |**2026-11-17**|**ProcReverser: Multi-Agent Black-Box Microarchitectural Reverse Engineering for Processor Vulnerability Analysis**|Guanqi Lyu et.al.|[2611.20827](http://arxiv.org/abs/2611.20827)|
 |**2026-11-17**|**Natural Language Programming: Rethinking Language, Memory, and Cognition in the Era of Generative AI**|Giovanni Adorni et.al.|[2611.23106](http://arxiv.org/abs/2611.23106)|
 |**2026-11-17**|**Transfer Once, Ask Locally: Compact Audio-Visual Memory for On-Device Question Answering**|Qitong Wang et.al.|[2611.23085](http://arxiv.org/abs/2611.23085)|

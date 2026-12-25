@@ -14,6 +14,9 @@ _Updated on 2026.12.25_
 |**2026-12-24**|**CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents**|Avinash Patnala et.al.|[2612.35695](http://arxiv.org/abs/2612.35695)|
 |**2026-12-24**|**RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes**|Tingfeng Lan et.al.|[2612.40527](http://arxiv.org/abs/2612.40527)|
 |**2026-12-24**|**PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs**|Ahmet Emin Yetkin et.al.|[2612.40521_(SC)](http://arxiv.org/abs/2612.40521)|
+|**2026-12-24**|**REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving**|Ruiyang Chen et.al.|[2612.40988_(ASPLOS)](http://arxiv.org/abs/2612.40988)|
+|**2026-12-24**|**The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache**|Lucian Bicsi et.al.|[2612.40502](http://arxiv.org/abs/2612.40502)|
+|**2026-12-24**|**eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs**|Runjing Song et.al.|[2612.40642](http://arxiv.org/abs/2612.40642)|
 |**2026-12-23**|**TriShard: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**|Hao Yin et.al.|[2612.26616_(DATE)](http://arxiv.org/abs/2612.26616)|
 |**2026-12-23**|**KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances**|Ya Zhang et.al.|[2612.36911](http://arxiv.org/abs/2612.36911)|
 |**2026-12-23**|**SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving**|Zhuofan Zhao et.al.|[2612.39579](http://arxiv.org/abs/2612.39579)|
