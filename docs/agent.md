@@ -10,6 +10,19 @@ _Updated on 2026.12.29_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-28**|**Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving**|Reza Sajjadinasab et.al.|[2612.45137](http://arxiv.org/abs/2612.45137)|
+|**2026-12-28**|**Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents**|Arya Raeesi et.al.|[2612.44916](http://arxiv.org/abs/2612.44916)|
+|**2026-12-28**|**FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines**|Yifei Wu et.al.|[2612.45300](http://arxiv.org/abs/2612.45300)|
+|**2026-12-28**|**Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair**|Xikai Yan et.al.|[2612.44815](http://arxiv.org/abs/2612.44815)|
+|**2026-12-28**|**Inference limits tacit collusion among language-model sellers in a uniform-price auction**|Nunzio Lore et.al.|[2612.44627](http://arxiv.org/abs/2612.44627)|
+|**2026-12-28**|**PolySync: LLM-Agent-Driven Polypropylene Scheduling System**|Renyu Wang et.al.|[2612.44382](http://arxiv.org/abs/2612.44382)|
+|**2026-12-28**|**ArchLean: Formally Verified Multi-Resolution Simulation and Auditing for Pre-RTL Computer Architecture**|Zekai Chen et.al.|[2612.44098](http://arxiv.org/abs/2612.44098)|
+|**2026-12-27**|**TesseraKV: KV Paging via Co-retrieval**|Jeffrey T. H. Wong et.al.|[2611.38220](http://arxiv.org/abs/2611.38220)|
+|**2026-12-27**|**SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models**|Zhixuan Liu et.al.|[2612.43735](http://arxiv.org/abs/2612.43735)|
+|**2026-12-25**|**Hardware Cliffs and the Limits of State Exposure: Serving Multi-Turn LLM Agents under Connect-and-Manage Power Envelopes**|Jiaheng Huang et.al.|[2612.42181](http://arxiv.org/abs/2612.42181)|
+|**2026-12-25**|**CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing**|Yibin Wang et.al.|[2612.41954](http://arxiv.org/abs/2612.41954)|
+|**2026-12-25**|**Who Moved My Decode Memory? Recovering Lost KV Cache in Disaggregated LLM Serving**|Qize Yang et.al.|[2612.41918](http://arxiv.org/abs/2612.41918)|
+|**2026-12-25**|**Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels**| InfynAI Kanon Team et.al.|[2612.41831](http://arxiv.org/abs/2612.41831)|
 |**2026-12-24**|**The FrontierOR Challenge: Agentic Algorithm Design for Operations Research**|Hai Wang et.al.|[2611.26171_(DATE)](http://arxiv.org/abs/2611.26171)|
 |**2026-12-24**|**CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents**|Avinash Patnala et.al.|[2612.35695](http://arxiv.org/abs/2612.35695)|
 |**2026-12-24**|**RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes**|Tingfeng Lan et.al.|[2612.40527](http://arxiv.org/abs/2612.40527)|
@@ -166,7 +179,6 @@ _Updated on 2026.12.29_
 |**2026-11-27**|**WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs**|Zedong Liu et.al.|[2611.36893](http://arxiv.org/abs/2611.36893)|
 |**2026-11-27**|**EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization**|Haiyan Qin et.al.|[2611.37129_(CHI)](http://arxiv.org/abs/2611.37129)|
 |**2026-11-27**|**Presage: Server-Aware Configuration and Predictive Scheduling for LLM Agent Serving**|Botao Zhu et.al.|[2611.36851](http://arxiv.org/abs/2611.36851)|
-|**2026-11-27**|**TesseraKV: KV Paging via Co-retrieval**|Jeffrey T. H. Wong et.al.|[2611.38220](http://arxiv.org/abs/2611.38220)|
 |**2026-11-26**|**PACE: Keeping the Right Tokens in the KV Cache Is Not Enough for Long-Horizon LLM Agents**|Suman Chatterjee et.al.|[2611.10240](http://arxiv.org/abs/2611.10240)|
 |**2026-11-26**|**Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving**|Longji Yao et.al.|[2611.36233](http://arxiv.org/abs/2611.36233)|
 |**2026-11-26**|**TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design**|Zhuohang Bian et.al.|[2611.35704](http://arxiv.org/abs/2611.35704)|

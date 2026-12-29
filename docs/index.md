@@ -10,13 +10,16 @@ _Updated on 2026.12.29_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-28**|**RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees**|Meghanadh Pulivarthi et.al.|[2610.11370](http://arxiv.org/abs/2610.11370)|
+|**2026-12-28**|**A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark**|Sojung Lucia Kim et.al.|[2612.34231](http://arxiv.org/abs/2612.34231)|
+|**2026-12-28**|**An Entity-Criterion-Action graph for cross-specialty SGLT2 inhibitor guidance: knowledge representation and clinical decision support**|Shiyao Xie et.al.|[2612.44854_(ICS)](http://arxiv.org/abs/2612.44854)|
+|**2026-12-28**|**Weaving the Web at Scale: A Data Probing Study on Document Relations for Long-Context and Beyond**|Hamed Bonab et.al.|[2612.44256](http://arxiv.org/abs/2612.44256)|
 |**2026-12-24**|**CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction**|Wenzhuo Fan et.al.|[2612.36662](http://arxiv.org/abs/2612.36662)|
 |**2026-12-24**|**PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs**|Ahmet Emin Yetkin et.al.|[2612.40521_(SC)](http://arxiv.org/abs/2612.40521)|
 |**2026-12-24**|**GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine**|Yeongji Noh et.al.|[2612.40121](http://arxiv.org/abs/2612.40121)|
 |**2026-12-23**|**When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search**|Takumi Yamaguchi et.al.|[2612.38552_(AAAI)](http://arxiv.org/abs/2612.38552)|
 |**2026-12-22**|**Title Anchors Help, Tested Co-occurrence Edges Do Not: A Component Analysis of LLM-Free Entity Graphs on Wikipedia Multi-Hop Benchmarks**|Yawar Azad et.al.|[2612.36692](http://arxiv.org/abs/2612.36692)|
 |**2026-12-22**|**Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions**|Thiago B. Pereira et.al.|[2612.37853](http://arxiv.org/abs/2612.37853)|
-|**2026-12-21**|**A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark**|Sojung Lucia Kim et.al.|[2612.34231](http://arxiv.org/abs/2612.34231)|
 |**2026-12-18**|**KNIT: Recovering the Passage That Top-k Truncation Cuts**|Zongye Lyu et.al.|[2612.30020_(ICLR)](http://arxiv.org/abs/2612.30020)|
 |**2026-12-16**|**Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation**|Wei Liu et.al.|[2612.27440](http://arxiv.org/abs/2612.27440)|
 |**2026-12-14**|**Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning**|Qunhui Zhang et.al.|[2612.05414_(CHES)](http://arxiv.org/abs/2612.05414)|
@@ -77,7 +80,6 @@ _Updated on 2026.12.29_
 |**2026-10-21**|**SD-Cache: Learnable Memory Consolidation with State-Guided Dynamic Caching**|Yuanhong Chen et.al.|[2611.31265](http://arxiv.org/abs/2611.31265)|
 |**2026-10-21**|**MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG**|Yuan Ren et.al.|[2612.25238_(ICMR)](http://arxiv.org/abs/2612.25238)|
 |**2026-10-19**|**StrucChunk: Structure-Aware Retrieval for Legal Document RAG**|Surya Deep Singh et.al.|[2610.26313](http://arxiv.org/abs/2610.26313)|
-|**2026-10-16**|**RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees**|Meghanadh Pulivarthi et.al.|[2610.11370](http://arxiv.org/abs/2610.11370)|
 |**2026-10-16**|**Stealthy Poisoning Attacks via Reused KV Cache of Reasoning**|L. Zhu et.al.|[2610.22873](http://arxiv.org/abs/2610.22873)|
 |**2026-10-16**|**FuseRAG: Fusing Structure and Evidence into Inference for Cost-Efficient Graph-based RAG**|Tingqi Wang et.al.|[2610.22818](http://arxiv.org/abs/2610.22818)|
 |**2026-10-15**|**PrefixFlow: Training-Time KV Caching for Schedule-Level Prefix Reuse in LLM RL Training**|Pengbo Li et.al.|[2606.01143_(ATC)](http://arxiv.org/abs/2606.01143)|
