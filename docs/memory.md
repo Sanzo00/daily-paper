@@ -10,6 +10,8 @@ _Updated on 2026.12.30_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-29**|**DUD: Decoupled Update Dynamics for Reliable Uncertainty Quantification in Large Language Models**|Yixin Bu et.al.|[2608.03411_(ACL)](http://arxiv.org/abs/2608.03411)|
+|**2026-12-29**|**LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces**|Zixuan Wang et.al.|[2612.09085](http://arxiv.org/abs/2612.09085)|
 |**2026-12-29**|**LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1**|Jiaming Wang et.al.|[2612.40549](http://arxiv.org/abs/2612.40549)|
 |**2026-12-29**|**PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression**|Dico Angelo et.al.|[2612.42842](http://arxiv.org/abs/2612.42842)|
 |**2026-12-29**|**A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning**|Jian Chen et.al.|[2612.42781_(AAAI)](http://arxiv.org/abs/2612.42781)|
@@ -755,7 +757,6 @@ _Updated on 2026.12.30_
 |**2026-12-05**|**SpatialNav: Revisit-Aware Spatial Exploration with Active Viewpoint Generation for Zero-Shot Object Navigation**|Jingzhi Huang et.al.|[2612.08660](http://arxiv.org/abs/2612.08660)|
 |**2026-12-05**|**DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference**|Xiaolong Meng et.al.|[2612.08622](http://arxiv.org/abs/2612.08622)|
 |**2026-12-05**|**Agent-Controlled Visual Memory for Video Generation**|Sungheon Jeong et.al.|[2612.09161](http://arxiv.org/abs/2612.09161)|
-|**2026-12-05**|**LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces**|Zixuan Wang et.al.|[2612.09085](http://arxiv.org/abs/2612.09085)|
 |**2026-12-05**|**TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation**|Haodong Lu et.al.|[2612.08977](http://arxiv.org/abs/2612.08977)|
 |**2026-12-05**|**EntityStory: Entity-Memory-Guided Multi-Agent Story Visualization with Character and Object Consistency**|Cheng Cheng et.al.|[2612.08953](http://arxiv.org/abs/2612.08953)|
 |**2026-12-05**|**SwarmEQA: Multi-UAV Embodied Question Answering**|Maojia Wu et.al.|[2612.08833](http://arxiv.org/abs/2612.08833)|
@@ -3801,7 +3802,6 @@ _Updated on 2026.12.30_
 |**2026-08-04**|**When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills**|Yongli Xiang et.al.|[2608.03700](http://arxiv.org/abs/2608.03700)|
 |**2026-08-04**|**The Agent Operating System (AOS): A Reference Operating Architecture for Distributed Agentic Systems**|Ankur Sharma et.al.|[2608.03214](http://arxiv.org/abs/2608.03214)|
 |**2026-08-04**|**When Does Disaggregation Pay? Simulating Prefill--Decode--Attention--FFN Specialization for Agentic LLM Inference**|Przemyslaw Forys et.al.|[2608.03741](http://arxiv.org/abs/2608.03741)|
-|**2026-08-04**|**DUD: Decoupled Update Dynamics for Reliable Uncertainty Quantification in Large Language Models**|Yixin Bu et.al.|[2608.03411_(ACL)](http://arxiv.org/abs/2608.03411)|
 |**2026-08-04**|**ETA: A New Agentic Paradigm for Embodied Tasks**|Yitong Chen et.al.|[2608.03924](http://arxiv.org/abs/2608.03924)|
 |**2026-08-04**|**Autoreflection: How Agentic Strange Loops Turn Human Culture into AI Infrastructure**|Holly Lewis et.al.|[2608.03800_(AVI)](http://arxiv.org/abs/2608.03800)|
 |**2026-08-04**|**AgenticVAU: Multi-Agent Explore-Verify Reasoning for Video Anomaly Understanding**|Yuxiang Duan et.al.|[2608.03779](http://arxiv.org/abs/2608.03779)|
