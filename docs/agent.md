@@ -6,10 +6,16 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.29_
+_Updated on 2026.12.30_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-29**|**SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models**|Zhixuan Liu et.al.|[2612.43735](http://arxiv.org/abs/2612.43735)|
+|**2026-12-29**|**Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving**|Seungjae Lim et.al.|[2612.46239](http://arxiv.org/abs/2612.46239)|
+|**2026-12-29**|**MemGist: Towards Autonomous Hybrid Memory for Large Language Models**|Kaining Liu et.al.|[2612.45943](http://arxiv.org/abs/2612.45943)|
+|**2026-12-29**|**Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting**|Yulin Song et.al.|[2612.46279](http://arxiv.org/abs/2612.46279)|
+|**2026-12-29**|**Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange**|Nahom Birhan et.al.|[2612.45723_(AAAI)](http://arxiv.org/abs/2612.45723)|
+|**2026-12-29**|**Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding**|Jikai Wang et.al.|[2612.47059](http://arxiv.org/abs/2612.47059)|
 |**2026-12-28**|**Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving**|Reza Sajjadinasab et.al.|[2612.45137](http://arxiv.org/abs/2612.45137)|
 |**2026-12-28**|**Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents**|Arya Raeesi et.al.|[2612.44916](http://arxiv.org/abs/2612.44916)|
 |**2026-12-28**|**FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines**|Yifei Wu et.al.|[2612.45300](http://arxiv.org/abs/2612.45300)|
@@ -17,8 +23,8 @@ _Updated on 2026.12.29_
 |**2026-12-28**|**Inference limits tacit collusion among language-model sellers in a uniform-price auction**|Nunzio Lore et.al.|[2612.44627](http://arxiv.org/abs/2612.44627)|
 |**2026-12-28**|**PolySync: LLM-Agent-Driven Polypropylene Scheduling System**|Renyu Wang et.al.|[2612.44382](http://arxiv.org/abs/2612.44382)|
 |**2026-12-28**|**ArchLean: Formally Verified Multi-Resolution Simulation and Auditing for Pre-RTL Computer Architecture**|Zekai Chen et.al.|[2612.44098](http://arxiv.org/abs/2612.44098)|
+|**2026-12-28**|**CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference**|Cunyang Wei et.al.|[2612.45583](http://arxiv.org/abs/2612.45583)|
 |**2026-12-27**|**TesseraKV: KV Paging via Co-retrieval**|Jeffrey T. H. Wong et.al.|[2611.38220](http://arxiv.org/abs/2611.38220)|
-|**2026-12-27**|**SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models**|Zhixuan Liu et.al.|[2612.43735](http://arxiv.org/abs/2612.43735)|
 |**2026-12-25**|**Hardware Cliffs and the Limits of State Exposure: Serving Multi-Turn LLM Agents under Connect-and-Manage Power Envelopes**|Jiaheng Huang et.al.|[2612.42181](http://arxiv.org/abs/2612.42181)|
 |**2026-12-25**|**CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing**|Yibin Wang et.al.|[2612.41954](http://arxiv.org/abs/2612.41954)|
 |**2026-12-25**|**Who Moved My Decode Memory? Recovering Lost KV Cache in Disaggregated LLM Serving**|Qize Yang et.al.|[2612.41918](http://arxiv.org/abs/2612.41918)|

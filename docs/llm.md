@@ -6,21 +6,27 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.29_
+_Updated on 2026.12.30_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-29**|**Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs**|Quan Nguyen-Tri et.al.|[2609.26796_(DATE)](http://arxiv.org/abs/2609.26796)|
+|**2026-12-29**|**SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models**|Zhixuan Liu et.al.|[2612.43735](http://arxiv.org/abs/2612.43735)|
+|**2026-12-29**|**ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration**|Niloofar Mohamadi et.al.|[2612.47152](http://arxiv.org/abs/2612.47152)|
+|**2026-12-29**|**CapsuleGQA: Group-Adaptive Attention Decoding on Multi-HBM Arm SME Servers**|Chenyang Huang et.al.|[2612.46264](http://arxiv.org/abs/2612.46264)|
+|**2026-12-29**|**Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving**|Seungjae Lim et.al.|[2612.46239](http://arxiv.org/abs/2612.46239)|
+|**2026-12-29**|**MemGist: Towards Autonomous Hybrid Memory for Large Language Models**|Kaining Liu et.al.|[2612.45943](http://arxiv.org/abs/2612.45943)|
 |**2026-12-28**|**Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving**|Reza Sajjadinasab et.al.|[2612.45137](http://arxiv.org/abs/2612.45137)|
 |**2026-12-28**|**Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents**|Arya Raeesi et.al.|[2612.44916](http://arxiv.org/abs/2612.44916)|
 |**2026-12-28**|**umt: Allocation-Aware RDMA Transport and Zero-Staging Characterization for Unified-Memory Accelerator SoCs**|Li Chen et.al.|[2612.44428_(MICRO)](http://arxiv.org/abs/2612.44428)|
 |**2026-12-28**|**mdx-MaaS: A Scalable AI Inference Service on the Academic Cloud mdx**|Toyotaro Suzumura et.al.|[2612.44181](http://arxiv.org/abs/2612.44181)|
+|**2026-12-28**|**Where Conversations Wait: Return-Aware KV Cache Placement for LLM Serving in LEO Networks**|Shuyang Li et.al.|[2612.45497](http://arxiv.org/abs/2612.45497)|
 |**2026-12-27**|**BasisKV: Value Latents for Communication and Key Routing**|Lixun Zhang et.al.|[2611.02583](http://arxiv.org/abs/2611.02583)|
 |**2026-12-27**|**TesseraKV: KV Paging via Co-retrieval**|Jeffrey T. H. Wong et.al.|[2611.38220](http://arxiv.org/abs/2611.38220)|
 |**2026-12-27**|**WicketKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving**|Zhuofan Zhao et.al.|[2612.39579_(DATE)](http://arxiv.org/abs/2612.39579)|
 |**2026-12-27**|**The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache**|Lucian Bicsi et.al.|[2612.40502](http://arxiv.org/abs/2612.40502)|
 |**2026-12-27**|**Shallow-Recompute, Deep-Offload: The Telescoping Value Law and Contiguous Split Architecture for Multi-Tier LLM Prefix Caching**|Yuyang Zhang et.al.|[2612.43473](http://arxiv.org/abs/2612.43473)|
 |**2026-12-27**|**FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference**|Huibing Dong et.al.|[2612.43420](http://arxiv.org/abs/2612.43420)|
-|**2026-12-27**|**SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models**|Zhixuan Liu et.al.|[2612.43735](http://arxiv.org/abs/2612.43735)|
 |**2026-12-27**|**You Can't Read My Mind: Non-interactive Secure Autoregressive LLM Inference**|Jiahao Zhong et.al.|[2612.43682](http://arxiv.org/abs/2612.43682)|
 |**2026-12-27**|**The Convexity Law of Prefix Caching: The Price of Prefix-Closure, Throughput-Tail-Latency Tradeoffs, and Competitive Eviction**|Yuyang Zhang et.al.|[2612.43476](http://arxiv.org/abs/2612.43476)|
 |**2026-12-26**|**LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models**|Qing-Yuan Shi et.al.|[2612.42720](http://arxiv.org/abs/2612.42720)|
@@ -437,7 +443,6 @@ _Updated on 2026.12.29_
 |**2026-09-23**|**KVFetch: Temporal Prefetching for the Missing Half of KV Cache Compression**|Linfeng Dong et.al.|[2610.08811_(ICLR)](http://arxiv.org/abs/2610.08811)|
 |**2026-09-22**|**Preserving Speech-to-Text LLM Capabilities in Speech-to-Speech Generation**|Yuxuan Hu et.al.|[2606.30944](http://arxiv.org/abs/2606.30944)|
 |**2026-09-22**|**StepKV: Step-Aware KV Cache Compression for LLM Agents**|Boyu Feng et.al.|[2609.22158](http://arxiv.org/abs/2609.22158)|
-|**2026-09-22**|**Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs**|Quan Nguyen-Tri et.al.|[2609.26796](http://arxiv.org/abs/2609.26796)|
 |**2026-09-22**|**SARA: SLO-Aware Resource Allocation for Disaggregated Agentic LLM Services**|Shicong Liu et.al.|[2609.26763](http://arxiv.org/abs/2609.26763)|
 |**2026-09-22**|**Hot-Cold Tiering of HBM and High Bandwidth Flash for Agentic LLM Serving**|Jongjin Baek et.al.|[2609.25782](http://arxiv.org/abs/2609.25782)|
 |**2026-09-22**|**PAGE: Partition-Aware Gated KV-Cache Eviction**|Pankaj Kumar et.al.|[2609.22157](http://arxiv.org/abs/2609.22157)|
