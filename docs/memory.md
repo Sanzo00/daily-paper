@@ -58,7 +58,7 @@ _Updated on 2026.12.30_
 |**2026-12-28**|**ArchLean: Formally Verified Multi-Resolution Simulation and Auditing for Pre-RTL Computer Architecture**|Zekai Chen et.al.|[2612.44098](http://arxiv.org/abs/2612.44098)|
 |**2026-12-28**|**OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents**|Yixiang Zhu et.al.|[2612.45239](http://arxiv.org/abs/2612.45239)|
 |**2026-12-28**|**TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory**|Yanli Jiang et.al.|[2612.45072](http://arxiv.org/abs/2612.45072)|
-|**2026-12-28**|**AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control**| AI2 Robotics XLab Team et.al.|[2612.45040](http://arxiv.org/abs/2612.45040)|
+|**2026-12-28**|**AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control**| AI2 Robotics XLab Team et.al.|[2612.45040_(ISS)](http://arxiv.org/abs/2612.45040)|
 |**2026-12-28**|**Role Separation in Scientific Computing with Agentic AI: Splitting Human-Verified Baselines from Hardware-Specialized Accelerated Code**|Jean Rabault et.al.|[2612.45032](http://arxiv.org/abs/2612.45032)|
 |**2026-12-28**|**LiveTrainBench: Evaluating AI Agents as Online Training Supervisors**|Xinbo Wu et.al.|[2612.44999](http://arxiv.org/abs/2612.44999)|
 |**2026-12-28**|**VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation**|Yichen Liu et.al.|[2612.44968](http://arxiv.org/abs/2612.44968)|
