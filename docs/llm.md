@@ -6,10 +6,13 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.30_
+_Updated on 2026.12.31_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-30**|**ProCal-Omni: Zero-Eviction Calibration for Duration-Driven Modality Starvation in Audio-Visual LLMs**|Zhiruo Zhou et.al.|[2612.48325](http://arxiv.org/abs/2612.48325)|
+|**2026-12-30**|**AgentSession: A Session Protocol for Low-Overhead LLM Agent Serving**|Di Hu et.al.|[2612.48137](http://arxiv.org/abs/2612.48137)|
+|**2026-12-30**|**Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving**|Chaofan Ling et.al.|[2612.48021](http://arxiv.org/abs/2612.48021)|
 |**2026-12-29**|**Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs**|Quan Nguyen-Tri et.al.|[2609.26796_(DATE)](http://arxiv.org/abs/2609.26796)|
 |**2026-12-29**|**SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models**|Zhixuan Liu et.al.|[2612.43735](http://arxiv.org/abs/2612.43735)|
 |**2026-12-29**|**ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration**|Niloofar Mohamadi et.al.|[2612.47152](http://arxiv.org/abs/2612.47152)|

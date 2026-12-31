@@ -6,16 +6,24 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.30_
+_Updated on 2026.12.31_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-30**|**CED-Loop: Depth Looping for Memory-Bound Decoder Inference**|Xinyu Nan et.al.|[2612.07005](http://arxiv.org/abs/2612.07005)|
+|**2026-12-30**|**Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding**|Jikai Wang et.al.|[2612.47059](http://arxiv.org/abs/2612.47059)|
+|**2026-12-30**|**Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits**|Rongzheng Wang et.al.|[2612.48564](http://arxiv.org/abs/2612.48564)|
+|**2026-12-30**|**AgentSession: A Session Protocol for Low-Overhead LLM Agent Serving**|Di Hu et.al.|[2612.48137](http://arxiv.org/abs/2612.48137)|
+|**2026-12-30**|**Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving**|Chaofan Ling et.al.|[2612.48021](http://arxiv.org/abs/2612.48021)|
+|**2026-12-30**|**Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets**|Avinash Patnala et.al.|[2612.47674](http://arxiv.org/abs/2612.47674)|
+|**2026-12-30**|**ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols**|Tzu-Chun Chen et.al.|[2612.48936_(ICLR)](http://arxiv.org/abs/2612.48936)|
+|**2026-12-30**|**EvolveHLS: Evolving HLS Algorithms with LLMs Across Design Families**|Qihang Wu et.al.|[2612.48893](http://arxiv.org/abs/2612.48893)|
 |**2026-12-29**|**SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models**|Zhixuan Liu et.al.|[2612.43735](http://arxiv.org/abs/2612.43735)|
 |**2026-12-29**|**Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving**|Seungjae Lim et.al.|[2612.46239](http://arxiv.org/abs/2612.46239)|
 |**2026-12-29**|**MemGist: Towards Autonomous Hybrid Memory for Large Language Models**|Kaining Liu et.al.|[2612.45943](http://arxiv.org/abs/2612.45943)|
 |**2026-12-29**|**Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting**|Yulin Song et.al.|[2612.46279](http://arxiv.org/abs/2612.46279)|
 |**2026-12-29**|**Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange**|Nahom Birhan et.al.|[2612.45723_(AAAI)](http://arxiv.org/abs/2612.45723)|
-|**2026-12-29**|**Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding**|Jikai Wang et.al.|[2612.47059](http://arxiv.org/abs/2612.47059)|
+|**2026-12-29**|**SailDSE: Selective and Adaptive Intervention with LLMs for Hardware Design Space Exploration**|Xinhang Guo et.al.|[2612.47315](http://arxiv.org/abs/2612.47315)|
 |**2026-12-28**|**Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving**|Reza Sajjadinasab et.al.|[2612.45137](http://arxiv.org/abs/2612.45137)|
 |**2026-12-28**|**Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents**|Arya Raeesi et.al.|[2612.44916](http://arxiv.org/abs/2612.44916)|
 |**2026-12-28**|**FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines**|Yifei Wu et.al.|[2612.45300](http://arxiv.org/abs/2612.45300)|
@@ -25,6 +33,7 @@ _Updated on 2026.12.30_
 |**2026-12-28**|**ArchLean: Formally Verified Multi-Resolution Simulation and Auditing for Pre-RTL Computer Architecture**|Zekai Chen et.al.|[2612.44098](http://arxiv.org/abs/2612.44098)|
 |**2026-12-28**|**CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference**|Cunyang Wei et.al.|[2612.45583](http://arxiv.org/abs/2612.45583)|
 |**2026-12-27**|**TesseraKV: KV Paging via Co-retrieval**|Jeffrey T. H. Wong et.al.|[2611.38220](http://arxiv.org/abs/2611.38220)|
+|**2026-12-27**|**Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?**|Milad Shabani et.al.|[2612.47484_(CHI)](http://arxiv.org/abs/2612.47484)|
 |**2026-12-25**|**Hardware Cliffs and the Limits of State Exposure: Serving Multi-Turn LLM Agents under Connect-and-Manage Power Envelopes**|Jiaheng Huang et.al.|[2612.42181](http://arxiv.org/abs/2612.42181)|
 |**2026-12-25**|**CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing**|Yibin Wang et.al.|[2612.41954](http://arxiv.org/abs/2612.41954)|
 |**2026-12-25**|**Who Moved My Decode Memory? Recovering Lost KV Cache in Disaggregated LLM Serving**|Qize Yang et.al.|[2612.41918](http://arxiv.org/abs/2612.41918)|
@@ -154,7 +163,6 @@ _Updated on 2026.12.30_
 |**2026-12-04**|**TRACE: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference**|Qi Luo et.al.|[2611.34954_(AAAI)](http://arxiv.org/abs/2611.34954)|
 |**2026-12-04**|**CENT$: Cost-Efficient Token Serving at Scale**|Hakbeom Jang et.al.|[2612.07902](http://arxiv.org/abs/2612.07902)|
 |**2026-12-04**|**AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling**|Yu Yan et.al.|[2612.07180](http://arxiv.org/abs/2612.07180)|
-|**2026-12-04**|**CED-Loop: Depth Looping for Memory-Bound Decoder Inference**|Xinyu Nan et.al.|[2612.07005](http://arxiv.org/abs/2612.07005)|
 |**2026-12-03**|**Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review**|Gurjot Singh et.al.|[2612.03697_(NeurIPS)](http://arxiv.org/abs/2612.03697)|
 |**2026-12-03**|**JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference**|Zijian Wen et.al.|[2611.38629](http://arxiv.org/abs/2611.38629)|
 |**2026-12-03**|**CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion**|Houze Zhu et.al.|[2612.05037](http://arxiv.org/abs/2612.05037)|
