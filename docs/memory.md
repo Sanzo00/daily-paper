@@ -44,6 +44,10 @@ _Updated on 2026.12.31_
 |**2026-12-30**|**NormGenesis-Harness: What Execution Harnesses Do Multilingual Social-Norm Synthesis, Violation Recovery, and Adaptive Agents Require?**|Minki Hong et.al.|[2612.47898](http://arxiv.org/abs/2612.47898)|
 |**2026-12-30**|**AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads**|Ziji Chen et.al.|[2612.48724](http://arxiv.org/abs/2612.48724)|
 |**2026-12-30**|**GenNova: Compute--State Disaggregation for Efficient LLM Serving**|Jingyuan Tian et.al.|[2612.47964](http://arxiv.org/abs/2612.47964)|
+|**2026-12-30**|**GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs**|Chi Liu et.al.|[2612.48743_(CHI)](http://arxiv.org/abs/2612.48743)|
+|**2026-12-30**|**Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN**|Hwiju Cho et.al.|[2612.47705](http://arxiv.org/abs/2612.47705)|
+|**2026-12-30**|**Arterial: Practical and Complete Multi-Agent Path Finding in Polynomial Time**|Andy Li et.al.|[2612.48637](http://arxiv.org/abs/2612.48637)|
+|**2026-12-30**|**Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression**|Tai An et.al.|[2612.47560](http://arxiv.org/abs/2612.47560)|
 |**2026-12-29**|**DUD: Decoupled Update Dynamics for Reliable Uncertainty Quantification in Large Language Models**|Yixin Bu et.al.|[2608.03411_(ACL)](http://arxiv.org/abs/2608.03411)|
 |**2026-12-29**|**LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces**|Zixuan Wang et.al.|[2612.09085](http://arxiv.org/abs/2612.09085)|
 |**2026-12-29**|**LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1**|Jiaming Wang et.al.|[2612.40549](http://arxiv.org/abs/2612.40549)|
@@ -69,6 +73,7 @@ _Updated on 2026.12.31_
 |**2026-12-29**|**InteractiveWorld: Benchmarking Interactive LLM Agents and Human-AI Collaboration with User Simulation in Embodied Environments**|Qinsi Wang et.al.|[2610.33966](http://arxiv.org/abs/2610.33966)|
 |**2026-12-29**|**Multi-Hop Memory Propagation Attacks in Multi-Agent Systems**|Ocean Monjur et.al.|[2612.47304](http://arxiv.org/abs/2612.47304)|
 |**2026-12-29**|**A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents**|Haochen Zhang et.al.|[2612.47401](http://arxiv.org/abs/2612.47401)|
+|**2026-12-29**|**CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)**|Zhen Gao et.al.|[2612.47206](http://arxiv.org/abs/2612.47206)|
 |**2026-12-28**|**MemHarmBench: Evaluating Cross-Session Prompt Injection in Memory-Persistent AI Agents**|Zhihua Wang et.al.|[2611.01700](http://arxiv.org/abs/2611.01700)|
 |**2026-12-28**|**One View Does Not Fit All: Adaptive Memory Transformation Routing for LLM Agents**|Zhenyu Lei et.al.|[2612.10320_(DATE)](http://arxiv.org/abs/2612.10320)|
 |**2026-12-28**|**A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark**|Sojung Lucia Kim et.al.|[2612.34231](http://arxiv.org/abs/2612.34231)|

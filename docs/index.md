@@ -10,8 +10,8 @@ _Updated on 2026.12.31_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-30**|**Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning**|Qunhui Zhang et.al.|[2612.05414_(ATC)](http://arxiv.org/abs/2612.05414)|
 |**2026-12-28**|**RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees**|Meghanadh Pulivarthi et.al.|[2610.11370](http://arxiv.org/abs/2610.11370)|
-|**2026-12-28**|**Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning**|Qunhui Zhang et.al.|[2612.05414](http://arxiv.org/abs/2612.05414)|
 |**2026-12-28**|**A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark**|Sojung Lucia Kim et.al.|[2612.34231](http://arxiv.org/abs/2612.34231)|
 |**2026-12-28**|**An Entity-Criterion-Action graph for cross-specialty SGLT2 inhibitor guidance: knowledge representation and clinical decision support**|Shiyao Xie et.al.|[2612.44854_(ICS)](http://arxiv.org/abs/2612.44854)|
 |**2026-12-28**|**Weaving the Web at Scale: A Data Probing Study on Document Relations for Long-Context and Beyond**|Hamed Bonab et.al.|[2612.44256](http://arxiv.org/abs/2612.44256)|
