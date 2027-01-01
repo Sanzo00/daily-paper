@@ -6,10 +6,12 @@ nav_order: 1
 
 # RAG Papers
 
-_Updated on 2026.12.31_
+_Updated on 2027.01.01_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-31**|**KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs**|Haoran Luo et.al.|[2611.24294_(ICLR)](http://arxiv.org/abs/2611.24294)|
+|**2026-12-31**|**KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG**|Shizhuo Zhang et.al.|[2611.36349_(NeurIPS)](http://arxiv.org/abs/2611.36349)|
 |**2026-12-30**|**Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning**|Qunhui Zhang et.al.|[2612.05414_(ATC)](http://arxiv.org/abs/2612.05414)|
 |**2026-12-28**|**RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees**|Meghanadh Pulivarthi et.al.|[2610.11370](http://arxiv.org/abs/2610.11370)|
 |**2026-12-28**|**A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark**|Sojung Lucia Kim et.al.|[2612.34231](http://arxiv.org/abs/2612.34231)|
@@ -37,13 +39,11 @@ _Updated on 2026.12.31_
 |**2026-11-30**|**HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question**|Qingsen Ma et.al.|[2611.41395](http://arxiv.org/abs/2611.41395)|
 |**2026-11-30**|**Conversation-as-Data RAG: Comparing Graph-Based Retrieval Architectures for Cross-Meeting Question Answering**|Fernando Perez Tapia et.al.|[2611.41208](http://arxiv.org/abs/2611.41208)|
 |**2026-11-30**|**Ledger: Learned Budget Allocation For Approximate Nearest Neighbor Search**|Raghav Mittal et.al.|[2611.41192](http://arxiv.org/abs/2611.41192)|
-|**2026-11-26**|**KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG**|Shizhuo Zhang et.al.|[2611.36349_(NeurIPS)](http://arxiv.org/abs/2611.36349)|
 |**2026-11-26**|**SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs**|Dylan Uno Syahfaril et.al.|[2611.35414_(ALT)](http://arxiv.org/abs/2611.35414)|
 |**2026-11-24**|**SPARQL-Planned Single-Hop Traversal over a Live Knowledge Graph for Multi-Hop Question Answering**|Priyesh Vakharia et.al.|[2611.31771_(ACL)](http://arxiv.org/abs/2611.31771)|
 |**2026-11-23**|**SuSi-RAG: A Hybrid Graph RAG for Equipment Maintenance**|Hansi Zhang et.al.|[2611.30588_(SC)](http://arxiv.org/abs/2611.30588)|
 |**2026-11-20**|**GERF: A Token-Efficient Multimodal Retrieval Framework for Schema-Guided Scientific Information Extraction**|Yiyu Qian et.al.|[2611.28295](http://arxiv.org/abs/2611.28295)|
 |**2026-11-18**|**TCC-RAG: Temporal Causal Chain-Guided RAG for Temporal Knowledge Graph Question Answering**|Xinxun Zhang et.al.|[2610.38366_(ICDE)](http://arxiv.org/abs/2610.38366)|
-|**2026-11-18**|**KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs**|Haoran Luo et.al.|[2611.24294](http://arxiv.org/abs/2611.24294)|
 |**2026-11-18**|**LSP-RAG: Latent Scoring Perspectives for Knowledge Graph Retrieval-Augmented Generation**|Haochen Liu et.al.|[2611.25229](http://arxiv.org/abs/2611.25229)|
 |**2026-11-17**|**Multi-Granularity Context-Enhanced RAG over Multimodal Knowledge Graphs**|Zongyu Wu et.al.|[2608.25986](http://arxiv.org/abs/2608.25986)|
 |**2026-11-17**|**RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't**|Jingyu Liu et.al.|[2611.22179_(NeurIPS)](http://arxiv.org/abs/2611.22179)|

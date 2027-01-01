@@ -6,10 +6,14 @@ nav_order: 2
 
 # LLM Papers
 
-_Updated on 2026.12.31_
+_Updated on 2027.01.01_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-31**|**Quota-Based Aging for Prediction-Guided Scheduling in LLM Serving**|Hanzhi Zhang et.al.|[2610.17795_(CCC)](http://arxiv.org/abs/2610.17795)|
+|**2026-12-31**|**Understanding the Principles and Techniques of Efficient LLM Inference**|Zhenyu Wang et.al.|[2612.51084](http://arxiv.org/abs/2612.51084)|
+|**2026-12-31**|**Timetable: Serving LLM Agents with Efficiency Contexts**|Yi Chen et.al.|[2612.49771](http://arxiv.org/abs/2612.49771)|
+|**2026-12-31**|**Encoding Is Not Control: Which System-Prompt Rules Do Hybrid LLMs Read from Their Recurrent State?**|Ariste Yougbaré et.al.|[2612.50760_(SC)](http://arxiv.org/abs/2612.50760)|
 |**2026-12-30**|**ProCal-Omni: Zero-Eviction Calibration for Duration-Driven Modality Starvation in Audio-Visual LLMs**|Zhiruo Zhou et.al.|[2612.48325](http://arxiv.org/abs/2612.48325)|
 |**2026-12-30**|**AgentSession: A Session Protocol for Low-Overhead LLM Agent Serving**|Di Hu et.al.|[2612.48137](http://arxiv.org/abs/2612.48137)|
 |**2026-12-30**|**Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving**|Chaofan Ling et.al.|[2612.48021](http://arxiv.org/abs/2612.48021)|
@@ -364,7 +368,6 @@ _Updated on 2026.12.31_
 |**2026-10-14**|**PN-Mix: Pair-Norm Guided Mixed-Precision Key Cache Quantization for Efficient Long-Output LLM Inference**|Gil Jae Song et.al.|[2610.19605_(EMNLP)](http://arxiv.org/abs/2610.19605)|
 |**2026-10-13**|**HAServe: Horizon-Aware Scheduling and Memory Co-Design for Efficient LLM Serving**|Xingyu Qu et.al.|[2605.08581](http://arxiv.org/abs/2605.08581)|
 |**2026-10-13**|**RadixFlow: Filling Execution Bubbles in Prefix-Cached Hybrid LLM Serving**|Huihao Jing et.al.|[2610.18143](http://arxiv.org/abs/2610.18143)|
-|**2026-10-13**|**Quota-Based Aging for Prediction-Guided Scheduling in LLM Serving**|Hanzhi Zhang et.al.|[2610.17795_(CCC)](http://arxiv.org/abs/2610.17795)|
 |**2026-10-13**|**MultiAlloc: Budget-Aware Precision Allocation for KV Cache Quantization**|Yangchengyu Zhou et.al.|[2610.18642](http://arxiv.org/abs/2610.18642)|
 |**2026-10-13**|**Joint Subspace Sparse Attention for Efficient Long-Context Decoding**|Jiwon Song et.al.|[2610.19026](http://arxiv.org/abs/2610.19026)|
 |**2026-10-12**|**MLAfication: Efficiently Enabling High-Fidelity MLA for Modern LLMs**|Zile Wang et.al.|[2610.17202](http://arxiv.org/abs/2610.17202)|

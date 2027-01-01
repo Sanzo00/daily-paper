@@ -6,10 +6,14 @@ nav_order: 4
 
 # Agent Papers
 
-_Updated on 2026.12.31_
+_Updated on 2027.01.01_
 
 | Publish Date | Title | Authors | PDF |
 |:-------------|:------|:--------|:----|
+|**2026-12-31**|**Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels**| InfynAI Kanon Team et.al.|[2612.41831](http://arxiv.org/abs/2612.41831)|
+|**2026-12-31**|**Fenjue & Sharinga: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving**|Xiyang Chen et.al.|[2612.50314](http://arxiv.org/abs/2612.50314)|
+|**2026-12-31**|**Timetable: Serving LLM Agents with Efficiency Contexts**|Yi Chen et.al.|[2612.49771](http://arxiv.org/abs/2612.49771)|
+|**2026-12-31**|**PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving**|Tianqi Zhang et.al.|[2612.49614](http://arxiv.org/abs/2612.49614)|
 |**2026-12-30**|**CED-Loop: Depth Looping for Memory-Bound Decoder Inference**|Xinyu Nan et.al.|[2612.07005](http://arxiv.org/abs/2612.07005)|
 |**2026-12-30**|**Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding**|Jikai Wang et.al.|[2612.47059](http://arxiv.org/abs/2612.47059)|
 |**2026-12-30**|**Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits**|Rongzheng Wang et.al.|[2612.48564](http://arxiv.org/abs/2612.48564)|
@@ -18,6 +22,7 @@ _Updated on 2026.12.31_
 |**2026-12-30**|**Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets**|Avinash Patnala et.al.|[2612.47674](http://arxiv.org/abs/2612.47674)|
 |**2026-12-30**|**ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols**|Tzu-Chun Chen et.al.|[2612.48936_(ICLR)](http://arxiv.org/abs/2612.48936)|
 |**2026-12-30**|**EvolveHLS: Evolving HLS Algorithms with LLMs Across Design Families**|Qihang Wu et.al.|[2612.48893](http://arxiv.org/abs/2612.48893)|
+|**2026-12-30**|**Every App Is a Gym? Reward Design for Real-World LLM Applications**|Arbel Haiman et.al.|[2612.49334](http://arxiv.org/abs/2612.49334)|
 |**2026-12-29**|**SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models**|Zhixuan Liu et.al.|[2612.43735](http://arxiv.org/abs/2612.43735)|
 |**2026-12-29**|**Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving**|Seungjae Lim et.al.|[2612.46239](http://arxiv.org/abs/2612.46239)|
 |**2026-12-29**|**MemGist: Towards Autonomous Hybrid Memory for Large Language Models**|Kaining Liu et.al.|[2612.45943](http://arxiv.org/abs/2612.45943)|
@@ -37,7 +42,6 @@ _Updated on 2026.12.31_
 |**2026-12-25**|**Hardware Cliffs and the Limits of State Exposure: Serving Multi-Turn LLM Agents under Connect-and-Manage Power Envelopes**|Jiaheng Huang et.al.|[2612.42181](http://arxiv.org/abs/2612.42181)|
 |**2026-12-25**|**CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing**|Yibin Wang et.al.|[2612.41954](http://arxiv.org/abs/2612.41954)|
 |**2026-12-25**|**Who Moved My Decode Memory? Recovering Lost KV Cache in Disaggregated LLM Serving**|Qize Yang et.al.|[2612.41918](http://arxiv.org/abs/2612.41918)|
-|**2026-12-25**|**Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels**| InfynAI Kanon Team et.al.|[2612.41831](http://arxiv.org/abs/2612.41831)|
 |**2026-12-24**|**The FrontierOR Challenge: Agentic Algorithm Design for Operations Research**|Hai Wang et.al.|[2611.26171_(DATE)](http://arxiv.org/abs/2611.26171)|
 |**2026-12-24**|**CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents**|Avinash Patnala et.al.|[2612.35695](http://arxiv.org/abs/2612.35695)|
 |**2026-12-24**|**RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes**|Tingfeng Lan et.al.|[2612.40527](http://arxiv.org/abs/2612.40527)|
